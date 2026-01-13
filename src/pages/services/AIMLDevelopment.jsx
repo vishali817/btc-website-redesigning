@@ -16,11 +16,9 @@ import {
     Target,
     ShieldCheck,
     Scale,
-    ArrowRight,
     Cpu,
     Network,
-    Bot,
-    Binary
+    Bot
 } from 'lucide-react';
 import Button from '../../components/Button';
 
@@ -333,7 +331,7 @@ const AIMLDevelopment = () => {
                             <div className="space-y-8">
                                 <div className="flex gap-6">
                                     <div className="w-12 h-12 rounded-xl bg-blue-50 flex items-center justify-center text-[#195bac] shrink-0">
-                                        <BrainCircuit size={24} />
+                                        <Brain size={24} />
                                     </div>
                                     <div>
                                         <h3 className="text-xl font-bold text-slate-900 mb-2">Intelligent Automation</h3>
@@ -342,7 +340,7 @@ const AIMLDevelopment = () => {
                                 </div>
                                 <div className="flex gap-6">
                                     <div className="w-12 h-12 rounded-xl bg-blue-50 flex items-center justify-center text-[#195bac] shrink-0">
-                                        <TrendingUp size={24} />
+                                        <LineChart size={24} />
                                     </div>
                                     <div>
                                         <h3 className="text-xl font-bold text-slate-900 mb-2">Predictive Forecasting</h3>
