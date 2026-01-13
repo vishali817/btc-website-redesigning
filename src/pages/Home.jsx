@@ -1,5 +1,5 @@
-import React, { Suspense } from 'react';
-const Spline = React.lazy(() => import('@splinetool/react-spline'));
+import React from 'react';
+import Spline from '@splinetool/react-spline';
 import { motion } from 'framer-motion';
 import { Code, Smartphone, Gamepad2, ChevronRight, Network, Waypoints, Layers, Cpu } from 'lucide-react';
 import Button from '../components/Button';
@@ -111,18 +111,11 @@ const Home = () => {
                             transition={{ duration: 1 }}
                             className="relative h-[400px] lg:h-[600px] w-full flex items-center justify-center lg:justify-end"
                         >
-                            <div className="relative w-full h-full lg:w-[120%] lg:-mr-[10%] rounded-3xl overflow-hidden shadow-2xl shadow-secondary/10 border border-white/40 bg-white/20 backdrop-blur-sm">
-                                <Suspense fallback={
-                                    <div className="w-full h-full flex items-center justify-center bg-slate-50">
-                                        <div className="w-10 h-10 border-4 border-secondary border-t-transparent rounded-full animate-spin"></div>
-                                    </div>
-                                }>
-                                    <Spline
-                                        scene="https://prod.spline.design/TyfIPkk14Ds7sL0t/scene.splinecode"
-                                        className="w-full h-full !bg-transparent"
-                                    />
-                                </Suspense>
-
+                            <div className="relative w-full h-[420px] lg:h-[600px] rounded-3xl overflow-hidden">
+                                <Spline
+                                    scene="https://prod.spline.design/TyfIPkk14Ds7sL0t/scene.splinecode"
+                                    className="w-full h-full"
+                                />
                                 {/* Overlay to prevent interactions if needed, or just partial */}
                                 <div className="absolute inset-0 pointer-events-none mix-blend-overlay bg-gradient-to-tr from-secondary/10 to-transparent" />
                             </div>
