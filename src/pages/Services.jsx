@@ -1,7 +1,7 @@
 import React from 'react';
 
 import { motion } from 'framer-motion';
-import { Code, Smartphone, Gamepad2, Cloud, Shield, Brain, Database, Globe } from 'lucide-react';
+import { Code, Smartphone, Layout, Gamepad2, Cloud, Shield, Brain, Database, Globe } from 'lucide-react';
 import ServiceCard from '../components/ServiceCard';
 
 const Services = () => {
@@ -17,6 +17,12 @@ const Services = () => {
             title: "Mobile App Development",
             description: "Native (iOS/Android) and Hybrid mobile apps that offer seamless performance and intuitive user interfaces.",
             link: "/services/app-development"
+        },
+        {
+            icon: Layout,
+            title: "UI/UX Design",
+            description: "User-centric UI/UX design solutions focused on usability, accessibility, and seamless digital experiences.",
+            link: "/services/ui-ux-design"
         },
         {
             icon: Gamepad2,
