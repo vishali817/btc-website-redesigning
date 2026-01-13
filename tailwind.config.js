@@ -8,8 +8,8 @@ export default {
         extend: {
             colors: {
                 primary: "#0f172a", // Slate 900
-                secondary: "#06b6d4", // Cyan 500
-                accent: "#38bdf8", // Sky 400
+                secondary: "#1C4D8D", // New Brand Blue
+                accent: "#0B2040", // Darker Navy for gradients
             },
             fontFamily: {
                 sans: ['Inter', 'sans-serif'],

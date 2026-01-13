@@ -1,30 +1,10 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Target, Lightbulb, Users, ShieldCheck } from 'lucide-react';
+import { Target, Lightbulb, Users, Globe, Cpu, Zap } from 'lucide-react';
+import CyberCard from './CyberCard';
 
 const WhoWeAre = () => {
-    const cards = [
-        {
-            icon: Lightbulb,
-            title: "Research-Driven Planning",
-            description: "We don't just guess; we analyze. Every project starts with deep research to ensure alignment with market needs."
-        },
-        {
-            icon: Target,
-            title: "UI-First Prototyping",
-            description: "Visualizing the end product early helps us refine user experiences before a single line of code is written."
-        },
-        {
-            icon: Users,
-            title: "Iterative Development",
-            description: "Agile methodologies allow us to adapt, improve, and deliver faster without compromising quality."
-        },
-        {
-            icon: ShieldCheck,
-            title: "Performance & Security",
-            description: "We build systems that are robust, secure, and optimized for high-scale performance."
-        }
-    ];
+
 
     return (
         <section className="py-24 bg-slate-50 relative overflow-hidden">
@@ -62,31 +42,25 @@ const WhoWeAre = () => {
                     </motion.p>
                 </div>
 
-                <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
-                    {cards.map((card, index) => (
-                        <motion.div
-                            key={index}
-                            initial={{ opacity: 0, y: 30 }}
-                            whileInView={{ opacity: 1, y: 0 }}
-                            viewport={{ once: false, margin: "-50px" }}
-                            transition={{ duration: 0.5, delay: index * 0.1, ease: "easeOut" }}
-                            whileHover={{
-                                y: -8,
-                                boxShadow: "0 20px 40px -10px rgba(0,0,0,0.1)"
-                            }}
-                            className="bg-white p-8 rounded-2xl border border-slate-100 shadow-sm transition-all duration-300 group relative overflow-hidden min-h-[280px] hover:border-secondary/50"
-                        >
-                            <div className="absolute inset-0 bg-gradient-to-br from-secondary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
-
-                            <div className="relative z-10">
-                                <div className="w-14 h-14 bg-slate-50 rounded-xl shadow-inner border border-slate-100 flex items-center justify-center mb-6 group-hover:bg-white group-hover:scale-110 transition-all duration-300">
-                                    <card.icon className="w-7 h-7 text-secondary" />
-                                </div>
-                                <h3 className="text-xl font-bold text-slate-900 mb-3">{card.title}</h3>
-                                <p className="text-slate-600 text-sm leading-relaxed">{card.description}</p>
-                            </div>
-                        </motion.div>
-                    ))}
+                <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+                    <CyberCard
+                        title="Vision"
+                        subtitle="Future-Ready Thinking"
+                        description="Strategic foresight and long-term digital transformation planning that keeps you ahead of the curve."
+                        icon={Globe}
+                    />
+                    <CyberCard
+                        title="Innovation"
+                        subtitle="AI-Driven Solutions"
+                        description="Intelligent automation, scalable platforms, and modern tech stacks built for the enterprise."
+                        icon={Cpu}
+                    />
+                    <CyberCard
+                        title="Leadership"
+                        subtitle="Enterprise Impact"
+                        description="Driving measurable results for global businesses through verified methodologies and expert guidance."
+                        icon={Zap}
+                    />
                 </div>
 
                 {/* Core Values Pills */}

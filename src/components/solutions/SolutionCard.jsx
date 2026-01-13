@@ -5,7 +5,7 @@ import { Link } from 'react-router-dom';
 
 const SolutionCard = ({ title, description, icon: Icon, to, color = "blue", image, logo, logoClass = "h-16 w-auto" }) => {
     const colorVariants = {
-        blue: "from-blue-500/10 to-cyan-500/10 hover:from-blue-500/20 hover:to-cyan-500/20 border-blue-200/20 hover:border-blue-400/50 text-blue-400",
+        blue: "from-secondary/10 to-accent/10 hover:from-secondary/20 hover:to-accent/20 border-secondary/20 hover:border-secondary/50 text-secondary",
         purple: "from-purple-500/10 to-pink-500/10 hover:from-purple-500/20 hover:to-pink-500/20 border-purple-200/20 hover:border-purple-400/50 text-purple-400",
         emerald: "from-emerald-500/10 to-teal-500/10 hover:from-emerald-500/20 hover:to-teal-500/20 border-emerald-200/20 hover:border-emerald-400/50 text-emerald-400",
         orange: "from-orange-500/10 to-amber-500/10 hover:from-orange-500/20 hover:to-amber-500/20 border-orange-200/20 hover:border-orange-400/50 text-orange-400",

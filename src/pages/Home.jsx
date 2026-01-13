@@ -1,4 +1,5 @@
-import React from 'react';
+import React, { Suspense } from 'react';
+const Spline = React.lazy(() => import('@splinetool/react-spline'));
 import { motion } from 'framer-motion';
 import { Code, Smartphone, Gamepad2, ChevronRight, Network, Waypoints, Layers, Cpu } from 'lucide-react';
 import Button from '../components/Button';
@@ -102,77 +103,41 @@ const Home = () => {
                             </motion.div>
                         </div>
 
-                        {/* Right Side Visual */}
+                        {/* Right Side Visual - Spline 3D Integration */}
                         <motion.div
                             initial={{ opacity: 0, x: 50 }}
                             whileInView={{ opacity: 1, x: 0 }}
                             viewport={{ once: false }}
                             transition={{ duration: 1 }}
-                            className="relative"
+                            className="relative h-[400px] lg:h-[600px] w-full flex items-center justify-center lg:justify-end"
                         >
-                            <div className="relative rounded-2xl overflow-hidden shadow-2xl border border-slate-200 bg-[#1e1e1e] aspect-square max-h-[500px] flex flex-col font-mono">
-                                {/* Window Control Bar */}
-                                <div className="h-8 bg-[#252526] border-b border-[#1e1e1e] flex items-center px-4 space-x-2 shrink-0">
-                                    <div className="w-3 h-3 rounded-full bg-[#ff5f56]"></div>
-                                    <div className="w-3 h-3 rounded-full bg-[#ffbd2e]"></div>
-                                    <div className="w-3 h-3 rounded-full bg-[#27c93f]"></div>
-                                    <div className="ml-4 text-xs text-gray-400 font-medium">src/solutions.js <span className="text-xs text-gray-500 ml-1">(Modified)</span></div>
-                                </div>
-                                {/* Code Area */}
-                                <div className="flex-1 p-6 text-sm md:text-base leading-relaxed overflow-hidden text-[#d4d4d4]">
-                                    <div className="text-[#6a9955] mb-2">// Our Divisions Portfolio</div>
-                                    <div><span className="text-[#569cd6]">const</span> <span className="text-[#9cdcfe]">division</span> <span className="text-[#d4d4d4]">=</span> <span className="text-[#ffd700]">{`{`}</span></div>
+                            <div className="relative w-full h-full lg:w-[120%] lg:-mr-[10%] rounded-3xl overflow-hidden shadow-2xl shadow-secondary/10 border border-white/40 bg-white/20 backdrop-blur-sm">
+                                <Suspense fallback={
+                                    <div className="w-full h-full flex items-center justify-center bg-slate-50">
+                                        <div className="w-10 h-10 border-4 border-secondary border-t-transparent rounded-full animate-spin"></div>
+                                    </div>
+                                }>
+                                    <Spline
+                                        scene="https://prod.spline.design/TyfIPkk14Ds7sL0t/scene.splinecode"
+                                        className="w-full h-full !bg-transparent"
+                                    />
+                                </Suspense>
 
-                                    <div className="pl-4">
-                                        <span className="text-[#9cdcfe]">linx</span><span className="text-[#d4d4d4]">:</span> <span className="text-[#ffd700]">{`{`}</span>
-                                    </div>
-                                    <div className="pl-8">
-                                        <span className="text-[#9cdcfe]">aiTelecalling</span><span className="text-[#d4d4d4]">:</span> <span className="text-[#ce9178]">"intelligent"</span><span className="text-[#d4d4d4]">,</span>
-                                    </div>
-                                    <div className="pl-8">
-                                        <span className="text-[#9cdcfe]">networkAuto</span><span className="text-[#d4d4d4]">:</span> <span className="text-[#ce9178]">"automated"</span><span className="text-[#d4d4d4]">,</span>
-                                    </div>
-                                    <div className="pl-8">
-                                        <span className="text-[#9cdcfe]">dataCenter</span><span className="text-[#d4d4d4]">:</span> <span className="text-[#ce9178]">"optimized"</span>
-                                    </div>
-                                    <div className="pl-4">
-                                        <span className="text-[#ffd700]">{`}`}</span><span className="text-[#d4d4d4]">,</span>
-                                    </div>
-
-                                    <div className="pl-4">
-                                        <span className="text-[#9cdcfe]">routes</span><span className="text-[#d4d4d4]">:</span> <span className="text-[#ffd700]">{`{`}</span>
-                                    </div>
-                                    <div className="pl-8">
-                                        <span className="text-[#9cdcfe]">courses</span><span className="text-[#d4d4d4]">:</span> <span className="text-[#ce9178]">"industry-ready"</span><span className="text-[#d4d4d4]">,</span>
-                                    </div>
-                                    <div className="pl-8">
-                                        <span className="text-[#9cdcfe]">internship</span><span className="text-[#d4d4d4]">:</span> <span className="text-[#ce9178]">"hands-on"</span><span className="text-[#d4d4d4]">,</span>
-                                    </div>
-                                    <div className="pl-8">
-                                        <span className="text-[#9cdcfe]">placement</span><span className="text-[#d4d4d4]">:</span> <span className="text-[#ce9178]">"guaranteed"</span>
-                                    </div>
-                                    <div className="pl-4">
-                                        <span className="text-[#ffd700]">{`}`}</span><span className="text-[#d4d4d4]">,</span>
-                                    </div>
-
-                                    <div className="pl-4">
-                                        <span className="text-[#9cdcfe]">zonet</span><span className="text-[#d4d4d4]">:</span> <span className="text-[#ffd700]">{`{`}</span>
-                                    </div>
-                                    <div className="pl-8">
-                                        <span className="text-[#9cdcfe]">blindSole</span><span className="text-[#d4d4d4]">:</span> <span className="text-[#ce9178]">"wearable-navigation"</span><span className="text-[#d4d4d4]">,</span>
-                                    </div>
-                                    <div className="pl-8">
-                                        <span className="text-[#9cdcfe]">smartAutomation</span><span className="text-[#d4d4d4]">:</span> <span className="text-[#ce9178]">"home-office"</span><span className="text-[#d4d4d4]">,</span>
-                                    </div>
-                                    <div className="pl-8">
-                                        <span className="text-[#9cdcfe]">hardwareSolutions</span><span className="text-[#d4d4d4]">:</span> <span className="text-[#ce9178]">"iot-devices"</span>
-                                    </div>
-                                    <div className="pl-4">
-                                        <span className="text-[#ffd700]">{`}`}</span>
-                                    </div>
-                                    <div><span className="text-[#ffd700]">{`}`}</span></div>
-                                </div>
+                                {/* Overlay to prevent interactions if needed, or just partial */}
+                                <div className="absolute inset-0 pointer-events-none mix-blend-overlay bg-gradient-to-tr from-secondary/10 to-transparent" />
                             </div>
+
+                            {/* Decorative Floating Elements */}
+                            <motion.div
+                                animate={{ y: [0, -20, 0] }}
+                                transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
+                                className="absolute -top-10 -right-10 w-24 h-24 bg-gradient-to-br from-secondary to-accent rounded-full blur-2xl opacity-40 animate-pulse pointer-events-none"
+                            />
+                            <motion.div
+                                animate={{ y: [0, 20, 0] }}
+                                transition={{ duration: 5, repeat: Infinity, ease: "easeInOut", delay: 1 }}
+                                className="absolute -bottom-10 -left-10 w-32 h-32 bg-gradient-to-tr from-accent to-secondary rounded-full blur-3xl opacity-30 animate-pulse pointer-events-none"
+                            />
                         </motion.div>
                     </div>
                 </div>
@@ -230,7 +195,7 @@ const Home = () => {
                                 description="Intelligent routing optimization for workflows, calls, and data streams."
                                 icon={Waypoints}
                                 to="/solutions/btc-routes"
-                                color="orange"
+                                color="emerald"
                                 logo={btcRoutesLogo}
                                 logoClass="h-16 w-[200px]"
                             />
