@@ -241,7 +241,7 @@ const UIUXDesign = () => {
                                 <Button to="/services" variant="outline" className="border-white/20 text-white hover:bg-white/10 px-8 py-4 text-lg">
                                     ← Back to Services
                                 </Button>
-                                <Button to="/contact" variant="primary" className="bg-white text-indigo-900 hover:bg-indigo-50 px-8 py-4 text-lg shadow-[0_0_30px_-5px_rgba(255,255,255,0.4)]">
+                                <Button to="/contact" variant="primary" className="bg-[#195bac] text-white hover:bg-[#144a8f] px-8 py-4 text-lg shadow-[0_0_30px_-5px_rgba(255,255,255,0.4)]">
                                     Start a Project
                                 </Button>
                             </motion.div>

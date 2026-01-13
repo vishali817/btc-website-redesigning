@@ -381,10 +381,9 @@ const AppDevelopment = () => {
             </section>
 
             {/* ---------------- TECHNICAL CAPABILITIES (ENHANCED) ---------------- */}
-            <section className="py-32 relative bg-slate-950 overflow-hidden">
-                {/* Dark Gradient Background */}
-                <div className="absolute inset-0 bg-gradient-to-b from-slate-900 via-slate-950 to-black" />
-                <div className="absolute inset-0 bg-[url('https://grainy-gradients.vercel.app/noise.svg')] opacity-5 mix-blend-overlay" />
+            <section className="py-32 relative bg-[#e9f4ff] overflow-hidden">
+                {/* Light Gradient Background */}
+                <div className="absolute inset-0 bg-gradient-to-b from-white via-[#e9f4ff] to-white opacity-50" />
 
                 <div className="container mx-auto px-6 relative z-10">
                     <div className="text-center mb-24">
@@ -392,7 +391,7 @@ const AppDevelopment = () => {
                             initial={{ opacity: 0, y: 20 }}
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: false }}
-                            className="text-4xl md:text-6xl font-bold text-white mb-6"
+                            className="text-4xl md:text-6xl font-bold text-slate-900 mb-6"
                         >
                             Technical Capabilities
                         </motion.h2>
@@ -401,7 +400,7 @@ const AppDevelopment = () => {
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: false }}
                             transition={{ delay: 0.1 }}
-                            className="text-xl text-slate-400 max-w-2xl mx-auto"
+                            className="text-xl text-slate-600 max-w-2xl mx-auto"
                         >
                             Our expertise spans the entire technology stack, ensuring robust and scalable solutions.
                         </motion.p>
@@ -422,7 +421,7 @@ const AppDevelopment = () => {
                                 }}
                                 className="relative group perspective-1000 transform-gpu"
                             >
-                                <div className="h-full bg-slate-900/50 backdrop-blur-sm border border-slate-800 rounded-3xl p-8 flex flex-col items-center text-center hover:bg-slate-800/50 transition-colors group-hover:border-indigo-500/50">
+                                <div className="h-full bg-white border border-slate-200 rounded-3xl p-8 flex flex-col items-center text-center hover:bg-white transition-colors group-hover:border-[#195bac]/30 shadow-xl">
                                     {/* Icon Container with continuous float */}
                                     <motion.div
                                         animate={{
@@ -435,16 +434,16 @@ const AppDevelopment = () => {
                                             ease: "easeInOut",
                                             delay: idx * 0.5 // stagger floats
                                         }}
-                                        className={`w-20 h-20 rounded-2xl bg-slate-800 flex items-center justify-center mb-8 border border-white/5 shadow-2xl group-hover:shadow-indigo-500/20 group-hover:scale-110 transition-all duration-300`}
+                                        className={`w-20 h-20 rounded-2xl bg-slate-50 flex items-center justify-center mb-8 border border-slate-200 shadow-lg group-hover:shadow-[#195bac]/20 group-hover:scale-110 transition-all duration-300`}
                                     >
                                         <cap.icon className={`w-10 h-10 ${cap.color}`} />
                                     </motion.div>
 
-                                    <h3 className="text-2xl font-bold text-white mb-4">{cap.title}</h3>
-                                    <p className="text-slate-400 leading-relaxed font-light">{cap.desc}</p>
+                                    <h3 className="text-2xl font-bold text-slate-900 mb-4">{cap.title}</h3>
+                                    <p className="text-slate-600 leading-relaxed font-light">{cap.desc}</p>
 
                                     {/* Decoration */}
-                                    <div className="absolute inset-0 rounded-3xl bg-gradient-to-b from-white/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none" />
+                                    <div className="absolute inset-0 rounded-3xl bg-gradient-to-b from-[#195bac]/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none" />
                                 </div>
                             </motion.div>
                         ))}
