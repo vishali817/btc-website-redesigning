@@ -414,7 +414,7 @@ const GameDevelopment = () => {
                                                 className="bg-slate-900 border border-slate-800 p-8 rounded-3xl transition-colors duration-300 relative group overflow-hidden transform-gpu preserve-3d shadow-lg"
                                             >
                                                 {/* 1. Background Gradient Shift */}
-                                                <div className="absolute inset-0 bg-gradient-to-br from-blue-50 via-indigo-50 to-white opacity-0 group-hover:opacity-100 transition-all duration-500 pointer-events-none" />
+                                                <div className="absolute inset-0 bg-gradient-to-br from-slate-900/50 via-slate-800/50 to-slate-900/50 opacity-0 group-hover:opacity-100 transition-all duration-500 pointer-events-none" />
 
                                                 {/* 2. Light Sweep Effect */}
                                                 <div className="absolute inset-0 bg-gradient-to-tr from-transparent via-white/50 to-transparent translate-x-[-150%] group-hover:animate-shimmer pointer-events-none" />

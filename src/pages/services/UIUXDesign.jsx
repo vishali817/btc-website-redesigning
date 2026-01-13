@@ -716,7 +716,7 @@ const UIUXDesign = () => {
                         <Button
                             to="/contact"
                             variant="primary"
-                            className="bg-blue-600 text-white hover:bg-blue-500 px-12 py-5 text-xl font-bold rounded-full shadow-2xl hover:shadow-white/20 hover:scale-105 transition-all duration-300"
+                            className="bg-[#195bac] text-white hover:bg-[#144a8f] px-12 py-5 text-xl font-bold rounded-full shadow-2xl hover:shadow-white/20 hover:scale-105 transition-all duration-300"
                         >
                             Start Your Project
                         </Button>

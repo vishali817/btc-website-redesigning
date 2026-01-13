@@ -553,11 +553,7 @@ const WebDevelopment = () => {
             <p className="text-xl text-slate-300 mb-12 max-w-2xl mx-auto">
               Let’s work together to create a website that drives your business forward.
             </p>
-            <Button
-              to="/contact"
-              variant="primary"
-              className="bg-white text-slate-900 hover:bg-blue-50 text-xl px-12 py-5 shadow-[0_0_50px_-10px_rgba(255,255,255,0.3)] hover:shadow-[0_0_70px_-10px_rgba(255,255,255,0.5)] hover:scale-105 transition-all duration-300 font-bold"
-            >
+            <Button to="/contact" variant="primary" className="bg-[#195bac] text-white hover:bg-[#144a8f] text-lg px-8 py-4 shadow-xl hover:shadow-secondary/30 transition-all hover:-translate-y-1">
               Start Your Project
             </Button>
           </motion.div>

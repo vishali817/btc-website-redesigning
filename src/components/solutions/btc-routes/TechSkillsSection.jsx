@@ -97,7 +97,7 @@ const CourseCard = ({ course }) => {
             whileHover={{ y: -10 }}
             className="group relative h-full perspective-1000"
         >
-            <div className="relative h-full bg-slate-900 border border-slate-800 rounded-3xl p-6 overflow-hidden transition-all duration-300 group-hover:border-slate-600 group-hover:shadow-2xl group-hover:shadow-blue-500/10">
+            <div className="relative h-full bg-white border border-slate-200 rounded-3xl p-6 overflow-hidden transition-all duration-300 group-hover:border-[#195bac]/30 group-hover:shadow-2xl group-hover:shadow-blue-500/10">
 
                 {/* Hover Glow Effect */}
                 <div className={`absolute inset-0 bg-gradient-to-br ${course.color} opacity-0 group-hover:opacity-5 transition-opacity duration-500`} />
@@ -105,36 +105,36 @@ const CourseCard = ({ course }) => {
                 {/* Header */}
                 <div className="flex justify-between items-start mb-6">
                     <div className={`w-14 h-14 rounded-2xl bg-gradient-to-br ${course.color} p-[1px]`}>
-                        <div className="w-full h-full bg-slate-950 rounded-2xl flex items-center justify-center">
-                            <course.icon size={28} className="text-white" />
+                        <div className="w-full h-full bg-white rounded-2xl flex items-center justify-center">
+                            <course.icon size={28} className="text-slate-800" />
                         </div>
                     </div>
-                    <span className={`px-3 py-1 rounded-full text-xs font-semibold bg-slate-800 border border-slate-700 uppercase tracking-wider ${course.level === 'Beginner' ? 'text-green-400' :
-                        course.level === 'Intermediate' ? 'text-yellow-400' : 'text-red-400'
+                    <span className={`px-3 py-1 rounded-full text-xs font-semibold bg-slate-100 border border-slate-200 uppercase tracking-wider ${course.level === 'Beginner' ? 'text-green-600' :
+                        course.level === 'Intermediate' ? 'text-yellow-600' : 'text-red-500'
                         }`}>
                         {course.level}
                     </span>
                 </div>
 
                 {/* Content */}
-                <h3 className="text-2xl font-bold text-white mb-3 group-hover:text-transparent group-hover:bg-clip-text group-hover:bg-gradient-to-r group-hover:from-white group-hover:to-slate-300 transition-colors">
+                <h3 className="text-2xl font-bold text-slate-900 mb-3 group-hover:text-[#195bac] transition-colors">
                     {course.title}
                 </h3>
-                <p className="text-slate-400 text-sm mb-6 leading-relaxed">
+                <p className="text-slate-600 text-sm mb-6 leading-relaxed">
                     {course.description}
                 </p>
 
                 {/* Tags */}
                 <div className="flex flex-wrap gap-2 mb-8">
                     {course.stack.map((tech) => (
-                        <span key={tech} className="px-2 py-1 bg-slate-800/50 rounded-md text-xs text-slate-300 border border-slate-700/50">
+                        <span key={tech} className="px-2 py-1 bg-slate-100 rounded-md text-xs text-slate-600 border border-slate-200">
                             {tech}
                         </span>
                     ))}
                 </div>
 
                 {/* Button */}
-                <button className="w-full py-3 rounded-xl bg-slate-800 hover:bg-slate-700 text-white font-semibold transition-all duration-300 flex items-center justify-center gap-2 group/btn border border-slate-700 hover:border-slate-600">
+                <button className="w-full py-3 rounded-xl bg-slate-100 hover:bg-[#195bac] text-slate-700 hover:text-white font-semibold transition-all duration-300 flex items-center justify-center gap-2 group/btn border border-slate-200 hover:border-[#195bac]">
                     Enroll Now
                     <ArrowRight size={18} className="group-hover/btn:translate-x-1 transition-transform" />
                 </button>
@@ -151,7 +151,7 @@ const TechSkillsSection = () => {
         : courses.filter(course => course.category === activeCategory);
 
     return (
-        <section className="py-24 bg-slate-950 relative overflow-hidden" id="tech-skills">
+        <section className="py-24 bg-slate-50 relative overflow-hidden" id="tech-skills">
             {/* Ambient Light */}
             <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-indigo-500/5 rounded-full blur-[120px] pointer-events-none" />
 
@@ -163,11 +163,11 @@ const TechSkillsSection = () => {
                         viewport={{ once: true }}
                         className="inline-block"
                     >
-                        <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">
+                        <h2 className="text-4xl md:text-5xl font-bold text-slate-900 mb-6">
                             Master In-Demand Tech Skills
                         </h2>
                     </motion.div>
-                    <p className="text-lg text-slate-400">
+                    <p className="text-lg text-slate-600">
                         Transform your career with industry-relevant courses, hands-on projects, and expert mentorship designed for real-world success
                     </p>
                 </div>
@@ -180,7 +180,7 @@ const TechSkillsSection = () => {
                             onClick={() => setActiveCategory(category)}
                             className={`px-6 py-3 rounded-full text-sm font-medium transition-all duration-300 relative ${activeCategory === category
                                 ? 'text-white shadow-lg shadow-blue-500/25'
-                                : 'text-slate-400 hover:text-white hover:bg-slate-800'
+                                : 'text-slate-600 hover:text-[#195bac] hover:bg-white'
                                 }`}
                         >
                             {activeCategory === category && (
