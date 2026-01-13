@@ -58,28 +58,28 @@ const processSteps = [
         title: "Research",
         desc: "Understanding your audience, competitors, and goals.",
         icon: Eye,
-        color: "bg-primary"
+        color: "bg-blue-500"
     },
     {
         id: "02",
         title: "Wireframes",
         desc: "Low-fidelity blueprints to map out the experience.",
         icon: Layout,
-        color: "bg-slate-700"
+        color: "bg-purple-500"
     },
     {
         id: "03",
         title: "Design",
         desc: "Crafting pixel-perfect UI that delights users.",
         icon: Palette,
-        color: "bg-primary"
+        color: "bg-pink-500"
     },
     {
         id: "04",
         title: "Prototype",
         desc: "Interactive demos to test and refine before launch.",
         icon: MousePointer2,
-        color: "bg-slate-700"
+        color: "bg-cyan-500"
     }
 ];
 
@@ -88,25 +88,25 @@ const principles = [
         title: "User-Centered Design",
         desc: "We prioritize user needs and behaviors in every design decision, ensuring intuitive and satisfying experiences.",
         icon: Eye,
-        gradient: "from-primary to-blue-400"
+        gradient: "from-blue-500 to-cyan-500"
     },
     {
         title: "Consistency",
         desc: "Maintaining visual and functional consistency across all screens and interactions for a seamless experience.",
         icon: Layers,
-        gradient: "from-slate-700 to-slate-500"
+        gradient: "from-purple-500 to-pink-500"
     },
     {
         title: "Accessibility",
         desc: "Designing for all users, regardless of abilities, ensuring compliance with WCAG guidelines.",
         icon: MousePointer2,
-        gradient: "from-primary to-secondary"
+        gradient: "from-amber-500 to-orange-500"
     },
     {
         title: "Simplicity",
         desc: "Reducing complexity and eliminating unnecessary elements to create clean, focused interfaces.",
         icon: Zap,
-        gradient: "from-slate-800 to-slate-600"
+        gradient: "from-emerald-500 to-teal-500"
     }
 ];
 
@@ -123,44 +123,44 @@ const services = [
         title: "Website UI/UX Design",
         description: "Engaging, conversion-focused websites that delight users",
         icon: Monitor,
-        color: "bg-primary"
+        color: "bg-blue-500"
     },
     {
         title: "Mobile App Design",
         description: "Intuitive mobile experiences for iOS and Android",
         icon: Smartphone,
-        color: "bg-slate-700"
+        color: "bg-purple-500"
     },
     {
         title: "Design Systems",
         description: "Scalable design systems for consistent brand experiences",
         icon: Palette,
-        color: "bg-primary"
+        color: "bg-pink-500"
     },
     {
         title: "UX Audit & Consulting",
         description: "Expert analysis and recommendations to improve existing products",
         icon: CheckCircle2,
-        color: "bg-slate-700"
+        color: "bg-emerald-500"
     },
     {
         title: "Interaction Design",
         description: "Meaningful animations and micro-interactions that enhance usability",
         icon: MousePointer2,
-        color: "bg-primary"
+        color: "bg-orange-500"
     },
     {
         title: "User Research",
         description: "In-depth user insights to inform design decisions",
         icon: Eye,
-        color: "bg-slate-700"
+        color: "bg-cyan-500"
     }
 ];
 
 const PrincipleNode = ({ item, alignment = "center" }) => {
     return (
         <motion.div
-            className={`group relative bg-white/10 backdrop-blur-xl border border-white/10 rounded-[2rem] p-6 lg:p-8 text-${alignment} transition-all duration-500 hover:bg-white/20 hover:border-white/40 hover:shadow-[0_0_50px_rgba(255,255,255,0.2)] shadow-2xl h-full flex flex-col justify-center`}
+            className={`group relative bg-slate-800/60 backdrop-blur-xl border border-white/10 rounded-[2rem] p-6 lg:p-8 text-${alignment} transition-all duration-500 hover:bg-slate-800/90 hover:border-indigo-400/50 hover:shadow-[0_0_50px_rgba(99,102,241,0.3)] shadow-2xl h-full flex flex-col justify-center`}
         >
             {/* Hover Glow Background */}
             <div className="absolute inset-0 bg-gradient-to-br from-indigo-500/0 via-purple-500/0 to-pink-500/0 group-hover:from-indigo-500/10 group-hover:via-purple-500/10 group-hover:to-pink-500/10 rounded-[2rem] transition-all duration-500 opacity-0 group-hover:opacity-100" />
@@ -196,15 +196,15 @@ const UIUXDesign = () => {
     const heroOpacity = useTransform(scrollYProgress, [0, 0.5], [1, 0]);
 
     return (
-        <div className="bg-[#e9f4ff] overflow-hidden">
+        <div className="bg-slate-50 overflow-hidden">
 
             {/* ================= HERO SECTION ================= */}
-            <section ref={targetRef} className="relative pt-44 pb-32 overflow-hidden bg-[#195bac] border-b border-white/10">
+            <section ref={targetRef} className="relative pt-44 pb-32 overflow-hidden bg-slate-900 border-b border-indigo-500/10">
                 {/* Animated Gradient Mesh Background */}
                 <div className="absolute inset-0 bg-[url('https://grainy-gradients.vercel.app/noise.svg')] opacity-20 mix-blend-overlay" />
-                <div className="absolute top-[-20%] left-[-10%] w-[800px] h-[800px] bg-white/10 rounded-full blur-[120px] pointer-events-none animate-pulse" />
-                <div className="absolute bottom-[-20%] right-[-10%] w-[600px] h-[600px] bg-blue-400/10 rounded-full blur-[100px] pointer-events-none animate-pulse delay-1000" />
-                <div className="absolute top-[30%] left-[40%] w-[400px] h-[400px] bg-white/5 rounded-full blur-[80px] pointer-events-none" />
+                <div className="absolute top-[-20%] left-[-10%] w-[800px] h-[800px] bg-purple-600/30 rounded-full blur-[120px] pointer-events-none animate-pulse" />
+                <div className="absolute bottom-[-20%] right-[-10%] w-[600px] h-[600px] bg-blue-600/30 rounded-full blur-[100px] pointer-events-none animate-pulse delay-1000" />
+                <div className="absolute top-[30%] left-[40%] w-[400px] h-[400px] bg-indigo-500/20 rounded-full blur-[80px] pointer-events-none" />
 
                 <div className="container mx-auto px-6 relative z-10 text-white">
                     <div className="grid lg:grid-cols-2 gap-16 items-center">
@@ -223,7 +223,7 @@ const UIUXDesign = () => {
 
                             <motion.h1
                                 variants={fadeUp}
-                                className="text-5xl md:text-7xl font-bold mb-6 leading-tight bg-clip-text text-transparent bg-gradient-to-r from-white via-blue-100 to-blue-300"
+                                className="text-5xl md:text-7xl font-bold mb-6 leading-tight bg-clip-text text-transparent bg-gradient-to-r from-white via-indigo-100 to-indigo-300"
                             >
                                 UI/UX Design
                             </motion.h1>
@@ -312,7 +312,7 @@ const UIUXDesign = () => {
             </section>
 
             {/* ================= PROCESS SECTION (TIMELINE) ================= */}
-            <section className="py-32 bg-[#e9f4ff] overflow-hidden relative">
+            <section className="py-32 bg-slate-50 overflow-hidden relative">
                 <div className="container mx-auto px-6 relative z-10">
                     <div className="text-center mb-20">
                         <motion.h2
@@ -344,7 +344,7 @@ const UIUXDesign = () => {
                                                     boxShadow: ["0 0 0 0px rgba(99, 102, 241, 0.4)", "0 0 0 20px rgba(99, 102, 241, 0)"],
                                                 }}
                                                 transition={{ duration: 2, repeat: Infinity }}
-                                                className="w-14 h-14 rounded-full bg-white border-4 border-[#195bac] flex items-center justify-center relative shadow-lg z-20"
+                                                className="w-14 h-14 rounded-full bg-white border-4 border-indigo-500 flex items-center justify-center relative shadow-lg z-20"
                                             >
                                                 <step.icon className="w-6 h-6 text-indigo-600" />
 
@@ -411,7 +411,7 @@ const UIUXDesign = () => {
             </section>
 
             {/* ================= DESIGN PRINCIPLES (RADIAL/DIAMOND LAYOUT) ================= */}
-            <section className="py-32 bg-[#195bac] relative overflow-hidden">
+            <section className="py-32 bg-slate-900 relative overflow-hidden">
                 {/* Background Atmosphere */}
                 <div className="absolute inset-0 bg-[url('https://grainy-gradients.vercel.app/noise.svg')] opacity-20 mix-blend-overlay" />
                 <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-indigo-500/20 rounded-full blur-[120px] pointer-events-none animate-pulse" />
@@ -424,7 +424,7 @@ const UIUXDesign = () => {
                         className="text-center mb-24 relative"
                     >
                         <div className="inline-block relative">
-                            <h2 className="text-4xl md:text-6xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-white via-blue-100 to-white mb-6 relative z-10">
+                            <h2 className="text-4xl md:text-6xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-white via-indigo-200 to-indigo-400 mb-6 relative z-10">
                                 Our Design DNA
                             </h2>
                             {/* Decorative line behind text */}
@@ -494,7 +494,7 @@ const UIUXDesign = () => {
                             <motion.div
                                 animate={{ scale: [1, 1.1, 1], boxShadow: ["0 0 20px rgba(99,102,241,0.3)", "0 0 50px rgba(99,102,241,0.6)", "0 0 20px rgba(99,102,241,0.3)"] }}
                                 transition={{ duration: 4, repeat: Infinity }}
-                                className="w-32 h-32 rounded-full bg-gradient-to-br from-white/20 to-white/10 flex items-center justify-center shadow-2xl relative z-20 cursor-default"
+                                className="w-32 h-32 rounded-full bg-gradient-to-br from-indigo-600 to-purple-600 flex items-center justify-center shadow-2xl relative z-20 cursor-default"
                             >
                                 <span className="text-white font-bold text-lg tracking-widest">CORE</span>
                                 <div className="absolute inset-0 border border-white/30 rounded-full animate-spin-slow w-[140%] h-[140%] -top-[20%] -left-[20%] border-dashed opacity-50" />
@@ -600,7 +600,7 @@ const UIUXDesign = () => {
             </section>
 
             {/* ================= DESIGN TOOLS ================= */}
-            <section className="py-24 bg-[#e9f4ff] overflow-hidden">
+            <section className="py-24 bg-slate-50 overflow-hidden">
                 <div className="container mx-auto px-6 text-center">
                     <motion.h2
                         initial={{ opacity: 0, y: 20 }}
@@ -633,8 +633,8 @@ const UIUXDesign = () => {
             </section>
 
             {/* ================= UI/UX SERVICES (UPDATED WITH ADVANCED 3D & 6 CARDS) ================= */}
-            <section className="py-32 bg-[#195bac] relative overflow-hidden">
-                <div className="absolute inset-0 bg-gradient-to-b from-[#195bac] via-[#144a8f] to-[#195bac]" />
+            <section className="py-32 bg-slate-900 relative overflow-hidden">
+                <div className="absolute inset-0 bg-gradient-to-b from-slate-900 via-indigo-950/20 to-slate-900" />
                 <div className="absolute inset-0 bg-[url('https://grainy-gradients.vercel.app/noise.svg')] opacity-10 mix-blend-overlay" />
 
                 <div className="container mx-auto px-6 relative z-10">
@@ -698,7 +698,7 @@ const UIUXDesign = () => {
 
             {/* ================= CTA SECTION ================= */}
             <section className="py-32 relative overflow-hidden">
-                <div className="absolute inset-0 bg-gradient-to-br from-[#195bac] via-[#144a8f] to-[#0f3465]" />
+                <div className="absolute inset-0 bg-gradient-to-br from-indigo-600 to-purple-700" />
                 <div className="absolute inset-0 bg-[url('https://grainy-gradients.vercel.app/noise.svg')] opacity-20 mix-blend-overlay" />
                 <div className="absolute top-0 right-0 w-[600px] h-[600px] bg-white/10 rounded-full blur-[100px] pointer-events-none" />
 
@@ -709,14 +709,14 @@ const UIUXDesign = () => {
                         viewport={{ once: false }}
                     >
                         <h2 className="text-4xl md:text-6xl font-bold mb-8">Design that speaks for itself.</h2>
-                        <div className="w-20 h-1.5 bg-white mx-auto rounded-full mb-8" />
-                        <p className="text-xl text-blue-100 mb-12 max-w-2xl mx-auto">
+                        <div className="w-20 h-1.5 bg-orange-500 mx-auto rounded-full mb-8" />
+                        <p className="text-xl text-indigo-100 mb-12 max-w-2xl mx-auto">
                             Let's work together to create experiences that delight your users.
                         </p>
                         <Button
                             to="/contact"
                             variant="primary"
-                            className="bg-white text-[#195bac] hover:bg-blue-50 px-12 py-5 text-xl font-bold rounded-full shadow-2xl hover:shadow-white/20 hover:scale-105 transition-all duration-300"
+                            className="bg-blue-600 text-white hover:bg-blue-500 px-12 py-5 text-xl font-bold rounded-full shadow-2xl hover:shadow-white/20 hover:scale-105 transition-all duration-300"
                         >
                             Start Your Project
                         </Button>

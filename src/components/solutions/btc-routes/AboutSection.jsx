@@ -4,11 +4,11 @@ import { Target, Flag, Compass, Quote } from 'lucide-react';
 
 const AboutSection = () => {
     return (
-        <section className="bg-[#195bac] py-24 overflow-hidden relative" id="about">
+        <section className="bg-slate-900 py-24 overflow-hidden relative" id="about">
             {/* Background */}
-            <div className="absolute top-0 left-0 w-full h-full bg-[#195bac]">
-                <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-white/5 rounded-full blur-[100px]" />
-                <div className="absolute bottom-0 left-0 w-[500px] h-[500px] bg-purple-600/10 rounded-full blur-[100px]" />
+            <div className="absolute top-0 left-0 w-full h-full bg-slate-900">
+                <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-blue-600/5 rounded-full blur-[100px]" />
+                <div className="absolute bottom-0 left-0 w-[500px] h-[500px] bg-purple-600/5 rounded-full blur-[100px]" />
             </div>
 
             <div className="container mx-auto px-6 relative z-10">
@@ -25,7 +25,7 @@ const AboutSection = () => {
                         <h4 className="text-blue-500 font-bold uppercase tracking-widest mb-3 text-sm">Who We Are</h4>
                         <h2 className="text-4xl md:text-5xl font-bold text-white mb-8">About Us</h2>
 
-                        <div className="space-y-6 text-blue-100 text-lg leading-relaxed">
+                        <div className="space-y-6 text-slate-400 text-lg leading-relaxed">
                             <p>
                                 We are a dynamic IT services company committed to nurturing the next generation of tech talent.
                                 BTC Routes is a premier division of Burj Tech Consultancy, dedicated to bridging the gap between academic learning and industry requirements.
@@ -50,15 +50,15 @@ const AboutSection = () => {
                                 whileInView={{ opacity: 1, x: 0 }}
                                 viewport={{ once: true }}
                                 transition={{ delay: i * 0.1 }}
-                                className="bg-white/10 backdrop-blur-sm p-6 rounded-2xl border border-white/20 hover:border-white/40 transition-all hover:-translate-y-1 hover:shadow-lg group"
+                                className="bg-slate-800/50 backdrop-blur-sm p-6 rounded-2xl border border-slate-700 hover:border-slate-500 transition-all hover:-translate-y-1 hover:shadow-lg group"
                             >
                                 <div className="flex items-start gap-5">
-                                    <div className={`p-3 rounded-xl bg-white/10 border border-white/10 text-${card.color}-300 group-hover:bg-${card.color}-500/20 transition-colors`}>
+                                    <div className={`p-3 rounded-xl bg-slate-800 border border-slate-700 text-${card.color}-400 group-hover:bg-${card.color}-500/10 transition-colors`}>
                                         <card.icon size={24} />
                                     </div>
                                     <div>
-                                        <h3 className="text-xl font-bold text-white mb-2 group-hover:text-blue-200 transition-colors">{card.title}</h3>
-                                        <p className="text-blue-100 leading-relaxed text-sm">{card.text}</p>
+                                        <h3 className="text-xl font-bold text-white mb-2 group-hover:text-blue-400 transition-colors">{card.title}</h3>
+                                        <p className="text-slate-400 leading-relaxed text-sm">{card.text}</p>
                                     </div>
                                 </div>
                             </motion.div>
@@ -73,7 +73,7 @@ const AboutSection = () => {
                     viewport={{ once: true }}
                     className="max-w-4xl mx-auto text-center relative"
                 >
-                    <div className="absolute -top-10 left-1/2 -translate-x-1/2 text-white/10 opacity-50">
+                    <div className="absolute -top-10 left-1/2 -translate-x-1/2 text-slate-800 opacity-50">
                         <Quote size={80} fill="currentColor" />
                     </div>
 

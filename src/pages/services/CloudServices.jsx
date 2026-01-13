@@ -211,7 +211,7 @@ const CloudServices = () => {
                         </p>
 
                         <div className="flex flex-wrap gap-4">
-                            <Button to="/contact" variant="primary" className="bg-white text-blue-600 hover:bg-blue-50 px-8 py-4 text-lg font-bold shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all border-none">
+                            <Button to="/contact" variant="primary" className="bg-[#0f3465] text-white hover:bg-[#195bac] px-8 py-4 text-lg font-bold shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all border-none">
                                 Get Consultation
                             </Button>
                             <Button to="/services" variant="outline" className="border-white text-white hover:bg-white/10 px-8 py-4 text-lg backdrop-blur-sm">
@@ -517,7 +517,7 @@ const CloudServices = () => {
 
                         <Button
                             to="/contact"
-                            className="bg-white text-[#195bac] hover:bg-blue-50 px-12 py-5 text-xl font-bold rounded-full shadow-[0_0_40px_-10px_rgba(255,255,255,0.6)] hover:scale-105 transition-transform"
+                            className="bg-[#0f3465] text-white hover:bg-slate-900 px-12 py-5 text-xl font-bold rounded-full shadow-[0_0_40px_-10px_rgba(255,255,255,0.6)] hover:scale-105 transition-transform"
                         >
                             Start Your Project
                         </Button>

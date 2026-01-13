@@ -349,7 +349,7 @@ const GameDevelopment = () => {
             </section>
 
             {/* ================= PROCESS SECTION (TIMELINE) ================= */}
-            <section className="py-32 bg-white relative overflow-hidden">
+            <section className="py-32 bg-slate-950 relative overflow-hidden">
                 <div className="absolute inset-0 bg-[url('https://grainy-gradients.vercel.app/noise.svg')] opacity-5 mix-blend-overlay" />
                 <div className="container mx-auto px-6 relative z-10">
                     <motion.div
@@ -358,8 +358,8 @@ const GameDevelopment = () => {
                         viewport={{ once: true }}
                         className="text-center mb-24"
                     >
-                        <h2 className="text-3xl md:text-5xl font-bold mb-6 text-slate-900">Our Game Development Process</h2>
-                        <p className="text-slate-600 max-w-2xl mx-auto">From concept to launch, we follow a rigorous pipeline to ensure quality and performance.</p>
+                        <h2 className="text-3xl md:text-5xl font-bold mb-6 text-white">Our Game Development Process</h2>
+                        <p className="text-slate-400 max-w-2xl mx-auto">From concept to launch, we follow a rigorous pipeline to ensure quality and performance.</p>
                     </motion.div>
 
                     <div className="relative max-w-4xl mx-auto">
@@ -379,7 +379,7 @@ const GameDevelopment = () => {
                                                     boxShadow: ["0 0 0 0px rgba(168, 85, 247, 0.4)", "0 0 0 20px rgba(168, 85, 247, 0)"],
                                                 }}
                                                 transition={{ duration: 2, repeat: Infinity }}
-                                                className="w-14 h-14 rounded-full bg-white border-4 border-purple-500 flex items-center justify-center relative shadow-[0_0_20px_rgba(168,85,247,0.4)] z-20"
+                                                className="w-14 h-14 rounded-full bg-slate-900 border-4 border-purple-500 flex items-center justify-center relative shadow-[0_0_20px_rgba(168,85,247,0.4)] z-20"
                                             >
                                                 <step.icon className={`w-6 h-6 ${step.color}`} />
                                             </motion.div>
@@ -411,7 +411,7 @@ const GameDevelopment = () => {
                                                     boxShadow: "0 25px 50px -12px rgba(168, 85, 247, 0.4)",
                                                     borderColor: "rgba(168, 85, 247, 0.8)"
                                                 }}
-                                                className="bg-slate-50 border border-slate-200 p-8 rounded-3xl transition-colors duration-300 relative group overflow-hidden transform-gpu preserve-3d shadow-lg"
+                                                className="bg-slate-900 border border-slate-800 p-8 rounded-3xl transition-colors duration-300 relative group overflow-hidden transform-gpu preserve-3d shadow-lg"
                                             >
                                                 {/* 1. Background Gradient Shift */}
                                                 <div className="absolute inset-0 bg-gradient-to-br from-blue-50 via-indigo-50 to-white opacity-0 group-hover:opacity-100 transition-all duration-500 pointer-events-none" />
@@ -432,7 +432,7 @@ const GameDevelopment = () => {
                                                         </div>
 
                                                         <div className="relative">
-                                                            <h3 className={`text-2xl font-bold text-slate-900 group-hover:text-[#195bac] transition-colors`}>
+                                                            <h3 className={`text-2xl font-bold text-white group-hover:text-[#195bac] transition-colors`}>
                                                                 {step.title}
                                                             </h3>
                                                             {/* Title Underline Animation */}
@@ -440,7 +440,7 @@ const GameDevelopment = () => {
                                                         </div>
                                                     </div>
 
-                                                    <p className="text-slate-600 group-hover:text-slate-800 transition-all duration-300 leading-relaxed transform group-hover:translate-x-1">
+                                                    <p className="text-slate-400 group-hover:text-slate-300 transition-all duration-300 leading-relaxed transform group-hover:translate-x-1">
                                                         {step.description}
                                                     </p>
                                                 </div>
@@ -478,11 +478,11 @@ const GameDevelopment = () => {
                                 viewport={{ once: true }}
                                 transition={{ delay: idx * 0.1 }}
                                 whileHover={{ scale: 1.02 }}
-                                className="group relative bg-[#e9f4ff] border border-white rounded-3xl p-8 overflow-hidden hover:border-[#195bac]/30 transition-colors duration-300 shadow-lg"
+                                className="group relative bg-slate-800 border border-slate-700 rounded-3xl p-8 overflow-hidden hover:border-[#195bac]/50 transition-colors duration-300 shadow-lg"
                             >
                                 {/* Background Image with Overlay */}
                                 <div className="absolute inset-0 opacity-10 group-hover:opacity-20 transition-opacity duration-500">
-                                    <div className="absolute inset-0 bg-gradient-to-t from-[#e9f4ff] via-[#e9f4ff]/80 to-transparent z-10" />
+                                    <div className="absolute inset-0 bg-gradient-to-t from-slate-900 via-slate-900/80 to-transparent z-10" />
                                     {/* Use diverse images based on index if available, or fallbacks */}
                                     <img
                                         src={useCases[idx]?.image || "https://images.unsplash.com/photo-1511512578047-dfb367046420?q=80&w=2071&auto=format"}
@@ -497,14 +497,14 @@ const GameDevelopment = () => {
                                         {service.highlight}
                                     </div>
 
-                                    <div className="mb-6 w-14 h-14 bg-white rounded-2xl flex items-center justify-center border border-[#195bac]/10 group-hover:bg-[#195bac] group-hover:border-[#195bac] transition-colors duration-300 shadow-md">
+                                    <div className="mb-6 w-14 h-14 bg-slate-900 rounded-2xl flex items-center justify-center border border-slate-700 group-hover:bg-[#195bac] group-hover:border-[#195bac] transition-colors duration-300 shadow-md">
                                         <service.icon className="w-7 h-7 text-[#195bac] group-hover:text-white" />
                                     </div>
 
-                                    <h3 className="text-2xl font-bold text-slate-900 mb-3 group-hover:text-[#195bac] transition-colors">
+                                    <h3 className="text-2xl font-bold text-white mb-3 group-hover:text-[#195bac] transition-colors">
                                         {service.title}
                                     </h3>
-                                    <p className="text-slate-600 leading-relaxed max-w-md">
+                                    <p className="text-slate-400 leading-relaxed max-w-md">
                                         {service.description}
                                     </p>
                                 </div>
