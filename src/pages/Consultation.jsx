@@ -89,14 +89,14 @@ const Consultation = () => {
     ];
 
     return (
-        <div className="min-h-screen bg-slate-50 font-sans selection:bg-indigo-100/50">
+        <div className="min-h-screen bg-[#e9f4ff] font-sans selection:bg-indigo-100/50">
 
             {/* 1. HERO SECTION */}
-            <section className="relative pt-40 pb-24 overflow-hidden bg-slate-900 border-b border-white/5">
+            <section className="relative pt-40 pb-24 overflow-hidden bg-[#e9f4ff] border-b border-white/50">
                 {/* Advanced Animated Background */}
                 <div className="absolute inset-0 bg-[url('https://grainy-gradients.vercel.app/noise.svg')] opacity-20 mix-blend-overlay" />
-                <div className="absolute top-0 right-0 w-[800px] h-[800px] bg-indigo-600/20 rounded-full blur-[120px] pointer-events-none animate-pulse" />
-                <div className="absolute bottom-0 left-0 w-[600px] h-[600px] bg-blue-600/10 rounded-full blur-[100px] pointer-events-none" />
+                <div className="absolute top-0 right-0 w-[800px] h-[800px] bg-[#195bac]/10 rounded-full blur-[120px] pointer-events-none animate-pulse" />
+                <div className="absolute bottom-0 left-0 w-[600px] h-[600px] bg-[#195bac]/5 rounded-full blur-[100px] pointer-events-none" />
 
                 <div className="container mx-auto px-6 relative z-10 text-center">
                     <motion.div
@@ -105,30 +105,30 @@ const Consultation = () => {
                         variants={staggerContainer}
                         className="max-w-4xl mx-auto"
                     >
-                        <motion.div variants={fadeUp} className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/10 border border-white/10 text-indigo-300 font-semibold text-sm mb-8 backdrop-blur-sm">
+                        <motion.div variants={fadeUp} className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#195bac]/10 border border-[#195bac]/20 text-[#195bac] font-semibold text-sm mb-8 backdrop-blur-sm">
                             <Sparkles className="w-4 h-4" />
                             <span>Transform Your Business Today</span>
                         </motion.div>
 
                         <motion.h1
                             variants={fadeUp}
-                            className="text-5xl md:text-7xl font-bold text-white mb-8 tracking-tight"
+                            className="text-5xl md:text-7xl font-bold text-slate-900 mb-8 tracking-tight"
                         >
-                            Get Expert <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-indigo-400">Consultation</span>
+                            Get Expert <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#195bac] to-blue-600">Consultation</span>
                         </motion.h1>
 
                         <motion.p
                             variants={fadeUp}
-                            className="text-xl text-slate-300 mb-10 leading-relaxed max-w-2xl mx-auto"
+                            className="text-xl text-slate-600 mb-10 leading-relaxed max-w-2xl mx-auto"
                         >
                             Discuss your ideas with our experts and get a tailored solution for your business. We help you navigate complex challenges with confidence.
                         </motion.p>
 
                         <motion.div variants={fadeUp} className="flex flex-wrap justify-center gap-4">
-                            <Button href="#consultation-form" className="bg-white text-indigo-900 px-8 py-4 rounded-full font-bold text-lg hover:bg-blue-50 transition-all shadow-[0_0_20px_rgba(255,255,255,0.3)] hover:scale-105">
+                            <Button href="#consultation-form" variant="primary" className="bg-[#195bac] text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-[#144a8f] transition-all shadow-lg hover:scale-105">
                                 Book Free Consultation
                             </Button>
-                            <Button href="tel:+1234567890" variant="outline" className="border-white/20 text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-white/10 transition-all">
+                            <Button href="tel:+1234567890" variant="outline" className="border-[#195bac] text-[#195bac] px-8 py-4 rounded-full font-bold text-lg hover:bg-[#195bac] hover:text-white transition-all bg-transparent">
                                 Talk to an Expert
                             </Button>
                         </motion.div>
@@ -183,7 +183,7 @@ const Consultation = () => {
             </section>
 
             {/* 3. PROCESS FLOW */}
-            <section className="py-24 bg-slate-50 overflow-hidden">
+            <section className="py-24 bg-[#e9f4ff] overflow-hidden">
                 <div className="container mx-auto px-6 text-center">
                     <motion.h2
                         initial={{ opacity: 0, y: 20 }}
@@ -211,7 +211,7 @@ const Consultation = () => {
                                 viewport={{ once: true }}
                                 transition={{ delay: idx * 0.2 }}
                                 whileHover={{ y: -5 }}
-                                className="relative z-10 bg-slate-50 p-4"
+                                className="relative z-10 bg-[#e9f4ff] p-4"
                             >
                                 <div className="w-24 h-24 rounded-full bg-white border-4 border-slate-100 flex items-center justify-center mx-auto mb-6 shadow-lg group hover:border-blue-500 transition-colors duration-300">
                                     <item.icon className="w-10 h-10 text-slate-400 group-hover:text-blue-600 transition-colors" />
@@ -334,7 +334,7 @@ const Consultation = () => {
                                 <motion.button
                                     whileHover={{ scale: 1.02 }}
                                     whileTap={{ scale: 0.98 }}
-                                    className="w-full py-4 bg-gradient-to-r from-blue-600 to-indigo-600 text-white font-bold rounded-xl shadow-lg hover:shadow-blue-500/30 transition-all text-lg flex items-center justify-center gap-2"
+                                    className="w-full py-4 bg-[#195bac] text-white font-bold rounded-xl shadow-lg hover:bg-[#144a8f] hover:shadow-[#195bac]/30 transition-all text-lg flex items-center justify-center gap-2"
                                 >
                                     <Send className="w-5 h-5" />
                                     Request Consultation

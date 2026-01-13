@@ -4,7 +4,7 @@ import { MapPin, Phone, Mail, Clock, Zap, Send } from 'lucide-react';
 
 const ContactSection = () => {
     return (
-        <section className="relative py-24 bg-slate-950 overflow-hidden" id="contact">
+        <section className="relative py-24 bg-[#195bac] overflow-hidden" id="contact">
             {/* Background Gradients */}
             <div className="absolute top-0 right-0 w-[600px] h-[600px] bg-blue-900/10 rounded-full blur-[120px] pointer-events-none" />
             <div className="absolute bottom-0 left-0 w-[500px] h-[500px] bg-indigo-900/10 rounded-full blur-[100px] pointer-events-none" />
@@ -21,7 +21,7 @@ const ContactSection = () => {
                     >
                         Let's Start a Conversation
                     </motion.h2>
-                    <p className="text-slate-400 text-lg">
+                    <p className="text-blue-100 text-lg">
                         Ready to begin your tech journey? Reach out to us and we'll help you get started.
                     </p>
                 </div>
@@ -36,13 +36,13 @@ const ContactSection = () => {
                         className="space-y-6"
                     >
                         {/* Location */}
-                        <div className="flex items-start gap-5 p-6 rounded-2xl bg-slate-900/50 border border-slate-800 backdrop-blur-sm hover:bg-slate-800 transition-colors">
-                            <div className="p-3 bg-slate-800 rounded-xl text-blue-400 shrink-0">
+                        <div className="flex items-start gap-5 p-6 rounded-2xl bg-white/10 border border-white/10 backdrop-blur-sm hover:bg-white/20 transition-colors">
+                            <div className="p-3 bg-white/20 rounded-xl text-blue-100 shrink-0">
                                 <MapPin size={24} />
                             </div>
                             <div>
                                 <h3 className="text-white font-bold mb-2">Our Location</h3>
-                                <p className="text-slate-400 leading-relaxed">
+                                <p className="text-blue-100 leading-relaxed">
                                     No.469, Pavalamalli Street<br />
                                     Narasimhapuram, Kakkalur<br />
                                     Tiruvallur - 602 003
@@ -52,34 +52,34 @@ const ContactSection = () => {
 
                         {/* Phone & Email */}
                         <div className="grid sm:grid-cols-2 gap-6">
-                            <div className="flex flex-col gap-4 p-6 rounded-2xl bg-slate-900/50 border border-slate-800 backdrop-blur-sm hover:bg-slate-800 transition-colors">
-                                <div className="p-3 bg-slate-800 rounded-xl text-green-400 w-fit">
+                            <div className="flex flex-col gap-4 p-6 rounded-2xl bg-white/10 border border-white/10 backdrop-blur-sm hover:bg-white/20 transition-colors">
+                                <div className="p-3 bg-white/20 rounded-xl text-green-300 w-fit">
                                     <Phone size={24} />
                                 </div>
                                 <div>
                                     <h3 className="text-white font-bold mb-1">Phone Number</h3>
-                                    <p className="text-slate-400">+91 9444369625</p>
+                                    <p className="text-blue-100">+91 9444369625</p>
                                 </div>
                             </div>
-                            <div className="flex flex-col gap-4 p-6 rounded-2xl bg-slate-900/50 border border-slate-800 backdrop-blur-sm hover:bg-slate-800 transition-colors">
-                                <div className="p-3 bg-slate-800 rounded-xl text-orange-400 w-fit">
+                            <div className="flex flex-col gap-4 p-6 rounded-2xl bg-white/10 border border-white/10 backdrop-blur-sm hover:bg-white/20 transition-colors">
+                                <div className="p-3 bg-white/20 rounded-xl text-orange-300 w-fit">
                                     <Mail size={24} />
                                 </div>
                                 <div>
                                     <h3 className="text-white font-bold mb-1">Email Address</h3>
-                                    <p className="text-slate-400 text-sm break-all">info.btcroutes@gmail.com</p>
+                                    <p className="text-blue-100 text-sm break-all">info.btcroutes@gmail.com</p>
                                 </div>
                             </div>
                         </div>
 
                         {/* Working Hours */}
-                        <div className="flex items-start gap-5 p-6 rounded-2xl bg-slate-900/50 border border-slate-800 backdrop-blur-sm hover:bg-slate-800 transition-colors">
-                            <div className="p-3 bg-slate-800 rounded-xl text-purple-400 shrink-0">
+                        <div className="flex items-start gap-5 p-6 rounded-2xl bg-white/10 border border-white/10 backdrop-blur-sm hover:bg-white/20 transition-colors">
+                            <div className="p-3 bg-white/20 rounded-xl text-purple-300 shrink-0">
                                 <Clock size={24} />
                             </div>
                             <div>
                                 <h3 className="text-white font-bold mb-2">Working Hours</h3>
-                                <div className="space-y-1 text-slate-400">
+                                <div className="space-y-1 text-blue-100">
                                     <div className="flex justify-between w-48">
                                         <span>Mon - Fri:</span>
                                         <span>9:00 AM - 6:30 PM</span>

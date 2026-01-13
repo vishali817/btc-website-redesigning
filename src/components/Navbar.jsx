@@ -55,12 +55,12 @@ const Navbar = () => {
     const isServiceActive = location.pathname.startsWith('/services') || location.pathname.startsWith('/solutions');
 
     return (
-        <nav className={`fixed w-full z-50 transition-all duration-300 bg-white ${scrolled ? 'shadow-lg py-2' : 'shadow-none py-4'}`}>
+        <nav className={`fixed w-full z-50 transition-all duration-300 bg-white ${scrolled ? 'shadow-lg py-2' : 'shadow-none py-2'}`}>
             <div className="container mx-auto px-4 flex items-center justify-between">
                 {/* Logo */}
                 {/* Logo */}
-                <Link to="/" className="flex items-center relative z-50 py-2 ml-8">
-                    <img src={btcLogo} alt="Burj Tech Consultancy" className={`w-auto object-contain transition-all duration-300 ${scrolled ? 'h-20' : 'h-32'}`} />
+                <Link to="/" className="flex items-center relative z-50 py-1 ml-8">
+                    <img src={btcLogo} alt="Burj Tech Consultancy" className={`w-auto object-contain transition-all duration-300 ${scrolled ? 'h-12' : 'h-16'}`} />
                 </Link>
 
                 {/* Desktop Menu */}

@@ -59,7 +59,7 @@ const Home = () => {
     return (
         <>
             {/* 1. Hero Section */}
-            <section className="relative overflow-hidden bg-slate-50 pt-44 pb-32 lg:pt-52 lg:pb-40">
+            <section className="relative overflow-hidden bg-[#e9f4ff] pt-44 pb-32 lg:pt-52 lg:pb-40">
                 <div className="absolute top-0 right-0 -mr-20 -mt-20 w-96 h-96 bg-secondary/10 rounded-full blur-3xl opacity-50 animate-pulse"></div>
                 <div className="absolute bottom-0 left-0 -ml-20 -mb-20 w-80 h-80 bg-accent/10 rounded-full blur-3xl opacity-50"></div>
 
@@ -144,14 +144,14 @@ const Home = () => {
             </section>
 
             {/* 2. Divisions Section - Exact Restoration */}
-            <section className="py-24 bg-slate-900 border-y border-slate-800 relative overflow-hidden">
-                <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full h-full bg-[radial-gradient(circle_at_top,_var(--tw-gradient-stops))] from-slate-800 via-slate-900 to-slate-900 opacity-50 pointer-events-none" />
+            <section className="py-24 bg-[#195bac] border-y border-[#195bac]/20 relative overflow-hidden">
+                <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full h-full bg-[radial-gradient(circle_at_top,_var(--tw-gradient-stops))] from-[#195bac] via-[#15468a] to-[#0f3465] opacity-50 pointer-events-none" />
 
                 <div className="container mx-auto px-6 relative z-10">
                     <motion.div {...fadeInUp} className="text-center mb-16">
-                        <span className="text-secondary font-semibold uppercase tracking-wider text-sm mb-2 block">Our Divisions</span>
+                        <span className="text-white/80 font-semibold uppercase tracking-wider text-sm mb-2 block">Our Divisions</span>
                         <h2 className="text-3xl md:text-5xl font-bold text-white mb-6">Specialized Ecosystems</h2>
-                        <p className="text-slate-400 max-w-2xl mx-auto text-lg">
+                        <p className="text-blue-100 max-w-2xl mx-auto text-lg">
                             Three powerful divisions working in harmony to deliver connectivity, routing, and scalable infrastructure.
                         </p>
                     </motion.div>
@@ -229,23 +229,23 @@ const Home = () => {
             <IndustriesSection />
 
             {/* 6. Why Choose Us (Original Stats + Cards) */}
-            <section className="py-24 bg-slate-900 text-white overflow-hidden">
+            <section className="py-24 bg-[#195bac] text-white overflow-hidden">
                 <div className="container mx-auto px-6">
                     <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
                         <motion.div {...fadeInUp}>
                             <h2 className="text-3xl md:text-5xl font-bold mb-6">Why Partner with Burj Tech?</h2>
-                            <p className="text-slate-400 text-xl mb-12 leading-relaxed">
+                            <p className="text-blue-100 text-xl mb-12 leading-relaxed">
                                 We blend technical expertise with business acumen to deliver solutions that are not just functional, but transformative.
                             </p>
 
                             <div className="grid grid-cols-2 gap-8 mb-12">
-                                <div className="p-6 bg-slate-800 rounded-2xl border border-slate-700 hover:border-secondary/50 hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
-                                    <h3 className="text-4xl font-bold text-secondary mb-2">100%</h3>
-                                    <p className="text-slate-400 font-medium">Client Satisfaction</p>
+                                <div className="p-6 bg-white/10 rounded-2xl border border-white/10 hover:border-white/30 hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+                                    <h3 className="text-4xl font-bold text-white mb-2">100%</h3>
+                                    <p className="text-blue-100 font-medium">Client Satisfaction</p>
                                 </div>
-                                <div className="p-6 bg-slate-800 rounded-2xl border border-slate-700 hover:border-accent/50 hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
-                                    <h3 className="text-4xl font-bold text-accent mb-2">24/7</h3>
-                                    <p className="text-slate-400 font-medium">Support Availability</p>
+                                <div className="p-6 bg-white/10 rounded-2xl border border-white/10 hover:border-white/30 hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+                                    <h3 className="text-4xl font-bold text-white mb-2">24/7</h3>
+                                    <p className="text-blue-100 font-medium">Support Availability</p>
                                 </div>
                             </div>
 
@@ -257,12 +257,12 @@ const Home = () => {
                                     { title: "Proven Methodology", desc: "Agile, transparent, and quality-driven delivery." },
                                 ].map((item, idx) => (
                                     <div key={idx} className="flex items-start">
-                                        <div className="w-12 h-12 rounded-full bg-slate-800 flex items-center justify-center shrink-0 mr-4 text-secondary border border-slate-700">
+                                        <div className="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center shrink-0 mr-4 text-white border border-white/20">
                                             <span className="font-bold text-lg">{idx + 1}</span>
                                         </div>
                                         <div>
                                             <h4 className="text-xl font-bold mb-1">{item.title}</h4>
-                                            <p className="text-slate-400">{item.desc}</p>
+                                            <p className="text-blue-100">{item.desc}</p>
                                         </div>
                                     </div>
                                 ))}
@@ -273,14 +273,14 @@ const Home = () => {
                             initial={{ opacity: 0, x: 50 }}
                             whileInView={{ opacity: 1, x: 0 }}
                             viewport={{ once: true }}
-                            className="relative min-h-[500px] bg-slate-800 rounded-3xl p-8 border border-slate-700 flex flex-col justify-center items-center text-center overflow-hidden"
+                            className="relative min-h-[500px] bg-white/10 rounded-3xl p-8 border border-white/10 flex flex-col justify-center items-center text-center overflow-hidden"
                         >
-                            <div className="absolute inset-0 bg-gradient-to-br from-secondary/10 to-accent/10 opacity-50" />
+                            <div className="absolute inset-0 bg-gradient-to-br from-white/5 to-white/5 opacity-50" />
                             <div className="relative z-10 p-4 rounded-full bg-white/10 backdrop-blur-md mb-6 border border-white/20">
                                 <Cpu className="w-20 h-20 text-white" />
                             </div>
                             <h3 className="relative z-10 text-3xl font-bold text-white mb-2">Technical Mastery</h3>
-                            <p className="relative z-10 text-slate-300">20+ Projects Completed Successfully</p>
+                            <p className="relative z-10 text-blue-100">20+ Projects Completed Successfully</p>
                         </motion.div>
                     </div>
                 </div>
@@ -290,8 +290,8 @@ const Home = () => {
             <TechStack />
 
             {/* 8. Final CTA */}
-            <section className="py-24 bg-gradient-to-br from-secondary to-accent relative overflow-hidden">
-                <div className="absolute inset-0 bg-black/10" />
+            <section className="py-24 bg-[#e9f4ff] relative overflow-hidden">
+                <div className="absolute inset-0 bg-white/50" />
                 <div className="container mx-auto px-6 text-center relative z-10">
                     <motion.div
                         initial={{ opacity: 0, y: 30 }}
@@ -299,17 +299,17 @@ const Home = () => {
                         viewport={{ once: false, margin: "-50px" }} // Triggers reverse on scroll up
                         transition={{ duration: 0.8, ease: "easeOut" }}
                     >
-                        <h2 className="text-3xl md:text-6xl font-bold text-white mb-8">
+                        <h2 className="text-3xl md:text-6xl font-bold text-slate-900 mb-8">
                             Ready to Experience the Difference?
                         </h2>
-                        <p className="text-white/95 text-xl md:text-2xl max-w-3xl mx-auto mb-12 leading-relaxed">
+                        <p className="text-slate-600 text-xl md:text-2xl max-w-3xl mx-auto mb-12 leading-relaxed">
                             Join the roster of satisfied clients scaling their business with Burj Tech's reliable IT solutions.
                         </p>
                         <div className="flex flex-col sm:flex-row gap-6 justify-center">
-                            <Button to="/contact" variant="white" className="text-lg px-10 py-4 shadow-xl text-secondary font-bold hover:scale-105 transition-transform duration-300">
+                            <Button to="/contact" variant="primary" className="text-lg px-10 py-4 shadow-xl hover:scale-105 transition-transform duration-300">
                                 Start a Project
                             </Button>
-                            <Button to="/services" variant="outline" className="text-lg px-10 py-4 border-2 border-white text-white hover:bg-white hover:text-secondary font-bold hover:scale-105 transition-transform duration-300">
+                            <Button to="/services" variant="outline" className="text-lg px-10 py-4 border-2 border-[#195bac] text-[#195bac] hover:bg-[#195bac] hover:text-white font-bold hover:scale-105 transition-transform duration-300">
                                 View All Services
                             </Button>
                         </div>

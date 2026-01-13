@@ -7,9 +7,10 @@ export default {
     theme: {
         extend: {
             colors: {
-                primary: "#0f172a", // Slate 900
-                secondary: "#1C4D8D", // New Brand Blue
-                accent: "#0B2040", // Darker Navy for gradients
+                primary: "#195bac", // Brand Blue
+                background: "#e9f4ff", // Global Light Background
+                secondary: "#195bac", // Mapped to primary
+                accent: "#195bac", // Replacing Dark Navy with Primary as requested
             },
             fontFamily: {
                 sans: ['Inter', 'sans-serif'],

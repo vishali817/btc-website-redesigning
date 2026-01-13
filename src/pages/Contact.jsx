@@ -30,7 +30,7 @@ const Contact = () => {
 
     return (
         <>
-            <section className="relative py-24 bg-slate-50 overflow-hidden min-h-screen">
+            <section className="relative py-24 bg-[#e9f4ff] overflow-hidden min-h-screen">
                 {/* Background Elements */}
                 <div className="absolute top-0 left-0 w-full h-full overflow-hidden pointer-events-none">
                     <div className="absolute top-[-10%] right-[-5%] w-96 h-96 bg-secondary/5 rounded-full blur-3xl" />
@@ -56,7 +56,7 @@ const Contact = () => {
                         className="text-center mb-20"
                     >
                         <div className="inline-block relative">
-                            <h1 className="text-4xl md:text-6xl font-extrabold text-slate-900 mb-6 bg-clip-text text-transparent bg-gradient-to-r from-slate-900 via-slate-700 to-slate-900">
+                            <h1 className="text-4xl md:text-6xl font-extrabold text-slate-900 mb-6 bg-clip-text text-transparent bg-gradient-to-r from-[#195bac] via-blue-600 to-[#195bac]">
                                 Get In Touch
                             </h1>
                             <motion.div
@@ -78,7 +78,7 @@ const Contact = () => {
                             whileInView="visible"
                             viewport={{ once: false, margin: "-50px" }}
                             variants={slideInLeft}
-                            className="bg-slate-900/95 backdrop-blur-xl text-white p-10 rounded-3xl shadow-2xl relative overflow-hidden group hover:-translate-y-2 transition-transform duration-500"
+                            className="bg-[#195bac] backdrop-blur-xl text-white p-10 rounded-3xl shadow-2xl relative overflow-hidden group hover:-translate-y-2 transition-transform duration-500"
                         >
                             <div className="absolute top-0 right-0 w-32 h-32 bg-secondary/10 rounded-bl-full -mr-10 -mt-10 transition-all duration-500 group-hover:bg-secondary/20" />
                             <div className="absolute bottom-0 left-0 w-24 h-24 bg-accent/10 rounded-tr-full -ml-8 -mb-8 transition-all duration-500 group-hover:bg-accent/20" />
@@ -103,13 +103,13 @@ const Contact = () => {
                                         >
                                             <motion.div
                                                 variants={iconPulse}
-                                                className="w-14 h-14 bg-slate-800/80 rounded-2xl flex items-center justify-center text-secondary shrink-0 border border-slate-700/50 group-hover/item:border-secondary/50 group-hover/item:shadow-lg transition-all duration-300"
+                                                className="w-14 h-14 bg-white/10 rounded-2xl flex items-center justify-center text-white shrink-0 border border-white/20 group-hover/item:border-white/40 group-hover/item:shadow-lg transition-all duration-300"
                                             >
                                                 <item.icon className="w-7 h-7" />
                                             </motion.div>
                                             <div>
-                                                <h4 className="text-xl font-semibold mb-2 group-hover/item:text-secondary transition-colors">{item.title}</h4>
-                                                <p className="text-slate-400 leading-relaxed max-w-xs">{item.content}</p>
+                                                <h4 className="text-xl font-semibold mb-2 group-hover/item:text-blue-200 transition-colors">{item.title}</h4>
+                                                <p className="text-blue-100 leading-relaxed max-w-xs">{item.content}</p>
                                             </div>
                                         </motion.div>
                                     ))}

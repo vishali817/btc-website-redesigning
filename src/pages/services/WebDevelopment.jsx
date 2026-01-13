@@ -101,42 +101,42 @@ const services = [
     desc: "Tailor-made web solutions built from scratch to meet your specific business requirements.",
     icon: Monitor,
     points: ["Responsive Design", "User Authentication", "API Integration", "Admin Dashboard"],
-    gradient: "from-blue-500 to-cyan-400",
-    shadow: "shadow-blue-500/30"
+    gradient: "from-primary to-blue-400",
+    shadow: "shadow-primary/30"
   },
   {
     title: "E-Commerce Solutions",
     desc: "Complete online stores with shopping carts, payment gateways, and inventory management.",
     icon: ShoppingCart,
     points: ["Product Management", "Payment Processing", "Order Tracking", "Inventory System"],
-    gradient: "from-emerald-500 to-teal-400",
-    shadow: "shadow-emerald-500/30"
+    gradient: "from-primary to-slate-400",
+    shadow: "shadow-primary/30"
   },
   {
     title: "Progressive Web Apps",
     desc: "Web applications that work offline and feel like native mobile apps.",
     icon: Smartphone,
     points: ["Offline Functionality", "Push Notifications", "App-like Experience", "Fast Loading"],
-    gradient: "from-purple-500 to-pink-400",
-    shadow: "shadow-purple-500/30"
+    gradient: "from-slate-700 to-slate-500",
+    shadow: "shadow-slate-500/30"
   },
   {
     title: "API Development",
     desc: "RESTful and GraphQL APIs that enable seamless integration with other systems.",
     icon: Server,
     points: ["REST / GraphQL APIs", "Third-party Integrations", "Webhook Support", "Documentation"],
-    gradient: "from-orange-500 to-amber-400",
-    shadow: "shadow-orange-500/30"
+    gradient: "from-slate-800 to-primary",
+    shadow: "shadow-primary/30"
   }
 ];
 
 const processSteps = [
-  { id: "01", title: "Discovery & Planning", desc: "We analyze your business goals, target audience, and technical requirements to build a clear development roadmap.", icon: Search, color: "bg-blue-500" },
-  { id: "02", title: "UI / UX Design", desc: "Designing intuitive, visually engaging interfaces that deliver excellent user experiences across all devices.", icon: LayoutTemplate, color: "bg-purple-500" },
-  { id: "03", title: "Frontend Development", desc: "Developing fast, responsive, and interactive user interfaces using modern frameworks and best practices.", icon: Code2, color: "bg-cyan-500" },
-  { id: "04", title: "Backend Development", desc: "Building robust server-side systems, APIs, and database architectures that power your application.", icon: Server, color: "bg-emerald-500" },
-  { id: "05", title: "Testing & QA", desc: "Conducting thorough testing across browsers and devices to ensure performance, stability, and security.", icon: Shield, color: "bg-orange-500" },
-  { id: "06", title: "Deployment & Maintenance", desc: "Launching the application into production and providing continuous support, updates, and maintenance.", icon: Rocket, color: "bg-rose-500" }
+  { id: "01", title: "Discovery & Planning", desc: "We analyze your business goals, target audience, and technical requirements to build a clear development roadmap.", icon: Search, color: "bg-primary" },
+  { id: "02", title: "UI / UX Design", desc: "Designing intuitive, visually engaging interfaces that deliver excellent user experiences across all devices.", icon: LayoutTemplate, color: "bg-slate-700" },
+  { id: "03", title: "Frontend Development", desc: "Developing fast, responsive, and interactive user interfaces using modern frameworks and best practices.", icon: Code2, color: "bg-primary" },
+  { id: "04", title: "Backend Development", desc: "Building robust server-side systems, APIs, and database architectures that power your application.", icon: Server, color: "bg-slate-700" },
+  { id: "05", title: "Testing & QA", desc: "Conducting thorough testing across browsers and devices to ensure performance, stability, and security.", icon: Shield, color: "bg-primary" },
+  { id: "06", title: "Deployment & Maintenance", desc: "Launching the application into production and providing continuous support, updates, and maintenance.", icon: Rocket, color: "bg-slate-700" }
 ];
 
 const benefits = [
@@ -180,7 +180,7 @@ const WebDevelopment = () => {
   return (
     <>
       {/* ================= HERO SECTION (Updated Text) ================= */}
-      <section ref={targetRef} className="relative pb-36 overflow-hidden bg-slate-50">
+      <section ref={targetRef} className="relative pb-36 overflow-hidden bg-[#e9f4ff]">
 
         {/* Advanced Gradient Background */}
         <div className="absolute inset-0 bg-gradient-to-br from-slate-50 via-white to-blue-50/50" />
@@ -304,7 +304,7 @@ const WebDevelopment = () => {
                   <ul className="space-y-3 mt-auto">
                     {service.points.map((point, idx) => (
                       <li key={idx} className="flex items-start text-xs font-semibold text-slate-700">
-                        <CheckCircle2 className="w-4 h-4 text-emerald-500 mr-2 mt-0.5 flex-shrink-0" />
+                        <CheckCircle2 className="w-4 h-4 text-primary mr-2 mt-0.5 flex-shrink-0" />
                         {point}
                       </li>
                     ))}
@@ -320,7 +320,7 @@ const WebDevelopment = () => {
       </section>
 
       {/* ================= PROCESS SECTION (TIMELINE) ================= */}
-      <section className="py-32 bg-slate-900 text-white relative overflow-hidden">
+      <section className="py-32 bg-[#195bac] text-white relative overflow-hidden">
         <div className="absolute inset-0 bg-[url('https://grainy-gradients.vercel.app/noise.svg')] opacity-20 mix-blend-overlay" />
 
         <div className="container mx-auto px-6 relative z-10">
@@ -347,7 +347,7 @@ const WebDevelopment = () => {
                           boxShadow: ["0 0 0 0px rgba(59, 130, 246, 0.4)", "0 0 0 20px rgba(59, 130, 246, 0)"],
                         }}
                         transition={{ duration: 2, repeat: Infinity }}
-                        className="w-14 h-14 rounded-full bg-slate-900 border-4 border-blue-500 flex items-center justify-center relative shadow-[0_0_20px_rgba(59,130,246,0.5)]"
+                        className="w-14 h-14 rounded-full bg-[#195bac] border-4 border-white flex items-center justify-center relative shadow-[0_0_20px_rgba(255,255,255,0.5)]"
                       >
                         <step.icon className="w-6 h-6 text-white" />
                       </motion.div>
@@ -404,11 +404,11 @@ const WebDevelopment = () => {
                                 {step.title}
                               </h3>
                               {/* Title Underline Animation */}
-                              <span className={`absolute -bottom-1 h-0.5 bg-blue-500 transition-all duration-500 w-0 group-hover:w-full ${isEven ? 'right-0' : 'left-0'}`} />
+                              <span className={`absolute -bottom-1 h-0.5 bg-white transition-all duration-500 w-0 group-hover:w-full ${isEven ? 'right-0' : 'left-0'}`} />
                             </div>
                           </div>
 
-                          <p className="text-slate-400 group-hover:text-slate-200 transition-all duration-300 leading-relaxed transform group-hover:translate-x-1">
+                          <p className="text-blue-100 group-hover:text-white transition-all duration-300 leading-relaxed transform group-hover:translate-x-1">
                             {step.desc}
                           </p>
                         </div>
@@ -426,10 +426,10 @@ const WebDevelopment = () => {
       </section>
 
       {/* ================= WHY CHOOSE US (DISTINCT DARK THEME) ================= */}
-      <section className="py-32 bg-indigo-950 relative overflow-hidden text-white">
+      <section className="py-32 bg-[#195bac] relative overflow-hidden text-white">
         {/* Abstract Background Shapes */}
-        <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-purple-500/20 rounded-full blur-[120px] pointer-events-none" />
-        <div className="absolute bottom-0 left-0 w-[500px] h-[500px] bg-blue-500/20 rounded-full blur-[120px] pointer-events-none" />
+        <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-white/20 rounded-full blur-[120px] pointer-events-none" />
+        <div className="absolute bottom-0 left-0 w-[500px] h-[500px] bg-white/10 rounded-full blur-[120px] pointer-events-none" />
 
         <div className="container mx-auto px-6 relative z-10">
           <div className="flex flex-col lg:flex-row gap-16 items-center mb-16">
@@ -440,9 +440,9 @@ const WebDevelopment = () => {
               className="lg:w-1/3"
             >
               <h2 className="text-4xl md:text-5xl font-bold mb-6 leading-tight">
-                Why Choose Our <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-purple-400">Web Services?</span>
+                Why Choose Our <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-200 to-white">Web Services?</span>
               </h2>
-              <p className="text-indigo-200 text-lg leading-relaxed">
+              <p className="text-blue-100 text-lg leading-relaxed">
                 We deliver exceptional value through our expertise and commitment to quality, ensuring your digital presence stands out.
               </p>
             </motion.div>
@@ -468,7 +468,7 @@ const WebDevelopment = () => {
                   </motion.div>
 
                   <h4 className="font-bold text-xl mb-2">{benefit.title}</h4>
-                  <p className="text-sm text-indigo-200">{benefit.desc}</p>
+                  <p className="text-sm text-blue-100">{benefit.desc}</p>
 
                   {/* Hover Glow */}
                   <div className="absolute -bottom-4 -right-4 w-24 h-24 bg-white/5 rounded-full blur-2xl group-hover:bg-white/10 transition-all" />
@@ -480,7 +480,7 @@ const WebDevelopment = () => {
       </section>
 
       {/* ================= TECHNOLOGIES (CONTINUOUS ROTATION) ================= */}
-      <section className="py-32 bg-slate-950 text-white overflow-hidden">
+      <section className="py-32 bg-[#195bac] text-white overflow-hidden">
         <div className="container mx-auto px-6">
           <motion.h2
             initial={{ opacity: 0, y: 20 }}
@@ -522,7 +522,7 @@ const WebDevelopment = () => {
                           className={`w-16 h-16 object-contain ${tech.invert ? 'brightness-0 invert' : ''}`}
                         />
                       </div>
-                      <span className="text-slate-300 font-semibold text-lg group-hover:text-white transition-colors">
+                      <span className="text-blue-100 font-semibold text-lg group-hover:text-white transition-colors">
                         {tech.name}
                       </span>
                     </motion.div>
@@ -535,9 +535,8 @@ const WebDevelopment = () => {
       </section>
 
       {/* ================= FINAL CTA (PREMIUM GLOW) ================= */}
-      <section className="py-40 relative overflow-hidden">
-        <div className="absolute inset-0 bg-slate-900 border-t border-white/10" />
-        <div className="absolute inset-0 bg-gradient-to-b from-slate-900 via-blue-900/20 to-slate-900" />
+      <section className="py-40 relative overflow-hidden bg-[#e9f4ff]">
+        <div className="absolute inset-0 bg-white/50" />
         <div className="absolute inset-0 bg-[url('https://grainy-gradients.vercel.app/noise.svg')] opacity-20 mix-blend-overlay" />
 
         <div className="container mx-auto px-6 relative z-10 text-center">
@@ -547,16 +546,16 @@ const WebDevelopment = () => {
             viewport={{ once: false }}
             transition={{ duration: 0.8 }}
           >
-            <h2 className="text-5xl md:text-7xl font-bold text-white mb-8 tracking-tight">
-              Ready to build your <br /><span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-emerald-400">next web project?</span>
+            <h2 className="text-5xl md:text-7xl font-bold text-slate-900 mb-8 tracking-tight">
+              Ready to build your <br /><span className="text-transparent bg-clip-text bg-gradient-to-r from-[#195bac] to-blue-400">next web project?</span>
             </h2>
-            <p className="text-xl text-slate-300 mb-12 max-w-2xl mx-auto">
+            <p className="text-xl text-slate-600 mb-12 max-w-2xl mx-auto">
               Let’s work together to create a website that drives your business forward.
             </p>
             <Button
               to="/contact"
               variant="primary"
-              className="bg-white text-slate-900 hover:bg-blue-50 text-xl px-12 py-5 shadow-[0_0_50px_-10px_rgba(255,255,255,0.3)] hover:shadow-[0_0_70px_-10px_rgba(255,255,255,0.5)] hover:scale-105 transition-all duration-300 font-bold"
+              className="bg-[#195bac] text-white hover:bg-[#144a8f] text-xl px-12 py-5 shadow-[0_0_50px_-10px_rgba(25,91,172,0.3)] hover:shadow-[0_0_70px_-10px_rgba(25,91,172,0.5)] hover:scale-105 transition-all duration-300 font-bold"
             >
               Start Your Project
             </Button>

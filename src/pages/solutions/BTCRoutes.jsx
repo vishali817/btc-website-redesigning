@@ -17,7 +17,7 @@ import BTCRoutesHeader from '../../components/solutions/btc-routes/BTCRoutesHead
 
 const BTCRoutes = () => {
     return (
-        <div className="min-h-screen bg-slate-50 font-sans text-slate-800 overflow-x-hidden selection:bg-blue-500/30 selection:text-blue-800">
+        <div className="min-h-screen bg-[#e9f4ff] font-sans text-slate-900 overflow-x-hidden selection:bg-[#195bac]/30 selection:text-white">
             <BTCRoutesHeader />
             {/* 1. Hero Section */}
             <BTCRoutesHero />

@@ -43,21 +43,21 @@ const steps = [
 
 const ProjectsSection = () => {
     return (
-        <section className="py-24 bg-slate-950 relative overflow-hidden">
+        <section className="py-24 bg-[#195bac] relative overflow-hidden">
             {/* Grid Background */}
-            <div className="absolute inset-0 bg-[linear-gradient(to_right,#80808012_1px,transparent_1px),linear-gradient(to_bottom,#80808012_1px,transparent_1px)] bg-[size:32px_32px] mask-gradient-to-b" />
+            <div className="absolute inset-0 bg-[linear-gradient(to_right,#ffffff12_1px,transparent_1px),linear-gradient(to_bottom,#ffffff12_1px,transparent_1px)] bg-[size:32px_32px] mask-gradient-to-b" />
 
             <div className="container mx-auto px-6 relative z-10">
                 <div className="text-center mb-20">
-                    <h4 className="text-blue-500 font-semibold tracking-widest uppercase text-sm mb-3">Our Services</h4>
+                    <h4 className="text-white/80 font-semibold tracking-widest uppercase text-sm mb-3">Our Services</h4>
                     <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">Professional Project Development</h2>
-                    <p className="text-lg text-slate-400 max-w-3xl mx-auto mb-8">
+                    <p className="text-lg text-blue-100 max-w-3xl mx-auto mb-8">
                         We specialize in guiding students through their final year projects with industry expertise, modern technologies, and comprehensive support.
                     </p>
                     {/* Technologies Pills */}
                     <div className="flex flex-wrap justify-center gap-2 mb-12">
                         {["React", "Node.js", "Python", "Flutter", "MongoDB", "AWS", "TensorFlow", "Docker"].map(tech => (
-                            <span key={tech} className="px-3 py-1 bg-slate-800 rounded-full text-xs text-slate-400 border border-slate-700">
+                            <span key={tech} className="px-3 py-1 bg-white/10 rounded-full text-xs text-blue-100 border border-white/20">
                                 {tech}
                             </span>
                         ))}
@@ -76,10 +76,10 @@ const ProjectsSection = () => {
                         >
                             {/* Connecting Line (Desktop) */}
                             {index < steps.length - 1 && (
-                                <div className="hidden lg:block absolute top-12 left-1/2 w-full h-[2px] bg-gradient-to-r from-slate-800 to-slate-900 -z-10 group-even:from-slate-800" />
+                                <div className="hidden lg:block absolute top-12 left-1/2 w-full h-[2px] bg-gradient-to-r from-white/10 to-white/5 -z-10 group-even:from-white/10" />
                             )}
 
-                            <div className="h-full bg-slate-900/50 backdrop-blur-sm border border-slate-800 p-8 rounded-2xl hover:border-slate-600 hover:bg-slate-800/80 transition-all duration-300 hover:-translate-y-2 hover:shadow-xl">
+                            <div className="h-full bg-white/5 backdrop-blur-sm border border-white/10 p-8 rounded-2xl hover:border-white/30 hover:bg-white/10 transition-all duration-300 hover:-translate-y-2 hover:shadow-xl">
                                 <div className={`w-16 h-16 rounded-2xl ${step.bg} ${step.border} border flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300`}>
                                     <step.icon className={`${step.color}`} size={32} />
                                 </div>
@@ -97,9 +97,9 @@ const ProjectsSection = () => {
 
                 <div className="mt-20 text-center">
                     <div className="inline-block">
-                        <p className="text-slate-400 mb-4 font-medium uppercase tracking-wide text-sm">Start Your Project Today</p>
-                        <div className="p-1 rounded-full bg-gradient-to-r from-blue-500 to-purple-500">
-                            <a href="/consultation" className="block px-12 py-4 bg-slate-950 rounded-full text-white font-bold hover:bg-slate-900 transition-colors">
+                        <p className="text-blue-200 mb-4 font-medium uppercase tracking-wide text-sm">Start Your Project Today</p>
+                        <div className="p-1 rounded-full bg-gradient-to-r from-blue-400 to-purple-400">
+                            <a href="/consultation" className="block px-12 py-4 bg-[#0f3465] rounded-full text-white font-bold hover:bg-blue-800 transition-colors">
                                 Get Started
                             </a>
                         </div>

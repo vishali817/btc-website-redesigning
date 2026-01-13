@@ -80,25 +80,25 @@ const appTypes = [
         title: "Native iOS Apps",
         desc: "High-performance applications built specifically for the Apple ecosystem using Swift and SwiftUI.",
         icon: Smartphone,
-        color: "from-blue-500 to-indigo-600"
+        color: "from-primary to-blue-400"
     },
     {
         title: "Native Android Apps",
         desc: "Robust and scalable Android solutions developed with Kotlin for maximum device compatibility.",
         icon: Smartphone,
-        color: "from-green-500 to-emerald-600"
+        color: "from-slate-700 to-slate-500"
     },
     {
         title: "Cross-Platform Apps",
         desc: "Efficient multi-platform apps using Flutter or React Native to reach all users with one codebase.",
         icon: Layers,
-        color: "from-purple-500 to-pink-600"
+        color: "from-primary to-secondary"
     },
     {
         title: "Progressive Web Apps",
         desc: "Web applications that offer a native-app-like experience with offline capabilities and push notifications.",
         icon: Globe,
-        color: "from-orange-500 to-amber-600"
+        color: "from-slate-800 to-slate-600"
     }
 ];
 
@@ -116,25 +116,25 @@ const capabilities = [
         title: "Scalable Architecture",
         desc: "We build applications that grow with your business using microservices and cloud-native approaches.",
         icon: Box,
-        color: "text-blue-400"
+        color: "text-primary"
     },
     {
         title: "API Development",
         desc: "RESTful and GraphQL APIs that enable seamless integration with other systems and services.",
         icon: Terminal,
-        color: "text-green-400"
+        color: "text-slate-400"
     },
     {
         title: "Cloud Integration",
         desc: "Deployment and integration with AWS, Google Cloud, Azure, and other cloud platforms.",
         icon: Cloud,
-        color: "text-purple-400"
+        color: "text-primary"
     },
     {
         title: "DevOps & CI/CD",
         desc: "Automated testing, continuous integration, and deployment pipelines for rapid iteration.",
         icon: GitBranch, // Replaced Settings with GitBranch for DevOps/CI/CD relevance
-        color: "text-orange-400"
+        color: "text-slate-400"
     }
 ];
 
@@ -162,9 +162,9 @@ const AppDevelopment = () => {
     return (
         <>
             {/* ---------------- HERO SECTION ---------------- */}
-            <section ref={targetRef} className="relative min-h-[90vh] bg-slate-950 overflow-hidden flex items-center py-20">
+            <section ref={targetRef} className="relative min-h-[90vh] bg-[#e9f4ff] overflow-hidden flex items-center py-20">
                 {/* Animated Background */}
-                <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,_var(--tw-gradient-stops))] from-indigo-900/40 via-slate-950 to-slate-950" />
+                <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,_var(--tw-gradient-stops))] from-white via-[#e9f4ff] to-[#e9f4ff]" />
                 <div className="absolute inset-0 bg-[url('https://grainy-gradients.vercel.app/noise.svg')] opacity-10 mix-blend-overlay" />
 
                 {/* Floating 3D Orbs */}
@@ -185,13 +185,13 @@ const AppDevelopment = () => {
                         animate={{ opacity: 1, x: 0 }}
                         transition={{ duration: 1 }}
                     >
-                        <div className="inline-block px-4 py-2 rounded-full border border-indigo-500/30 bg-indigo-500/10 text-indigo-300 text-sm font-semibold mb-8 backdrop-blur-md">
+                        <div className="inline-block px-4 py-2 rounded-full border border-[#195bac]/30 bg-[#195bac]/10 text-[#195bac] text-sm font-semibold mb-8 backdrop-blur-md">
                             FUTURE-READY APPLICATIONS
                         </div>
-                        <h1 className="text-5xl md:text-7xl font-bold text-white mb-6 leading-tight tracking-tight">
-                            App <span className="text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 to-cyan-400">Development</span>
+                        <h1 className="text-5xl md:text-7xl font-bold text-slate-900 mb-6 leading-tight tracking-tight">
+                            App <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#195bac] to-blue-600">Development</span>
                         </h1>
-                        <p className="text-xl text-slate-400 mb-10 leading-relaxed max-w-lg">
+                        <p className="text-xl text-slate-600 mb-10 leading-relaxed max-w-lg">
                             We build high-performance, scalable applications that transform your ideas into digital solutions users love.
                         </p>
 
@@ -275,7 +275,7 @@ const AppDevelopment = () => {
             </section>
 
             {/* ---------------- PROCESS SECTION (TIMELINE) ---------------- */}
-            <section className="py-32 bg-slate-900 text-white relative overflow-hidden">
+            <section className="py-32 bg-[#195bac] text-white relative overflow-hidden">
                 <div className="absolute inset-0 bg-[url('https://grainy-gradients.vercel.app/noise.svg')] opacity-20 mix-blend-overlay" />
 
                 <div className="container mx-auto px-6 relative z-10">
@@ -302,7 +302,7 @@ const AppDevelopment = () => {
                                                     boxShadow: ["0 0 0 0px rgba(99, 102, 241, 0.4)", "0 0 0 20px rgba(99, 102, 241, 0)"],
                                                 }}
                                                 transition={{ duration: 2, repeat: Infinity }}
-                                                className="w-14 h-14 rounded-full bg-slate-900 border-4 border-indigo-500 flex items-center justify-center relative shadow-[0_0_20px_rgba(79,70,229,0.5)]"
+                                                className="w-14 h-14 rounded-full bg-[#195bac] border-4 border-white flex items-center justify-center relative shadow-[0_0_20px_rgba(255,255,255,0.5)]"
                                             >
                                                 <step.icon className="w-6 h-6 text-white" />
                                             </motion.div>
@@ -363,7 +363,7 @@ const AppDevelopment = () => {
                                                         </div>
                                                     </div>
 
-                                                    <p className="text-slate-400 group-hover:text-slate-200 transition-all duration-300 leading-relaxed transform group-hover:translate-x-1">
+                                                    <p className="text-blue-100 group-hover:text-white transition-all duration-300 leading-relaxed transform group-hover:translate-x-1">
                                                         {step.desc}
                                                     </p>
                                                 </div>
@@ -381,9 +381,9 @@ const AppDevelopment = () => {
             </section>
 
             {/* ---------------- TECHNICAL CAPABILITIES (ENHANCED) ---------------- */}
-            <section className="py-32 relative bg-slate-950 overflow-hidden">
+            <section className="py-32 relative bg-[#195bac] overflow-hidden">
                 {/* Dark Gradient Background */}
-                <div className="absolute inset-0 bg-gradient-to-b from-slate-900 via-slate-950 to-black" />
+                <div className="absolute inset-0 bg-gradient-to-b from-[#195bac] via-[#144a8f] to-[#0f3465]" />
                 <div className="absolute inset-0 bg-[url('https://grainy-gradients.vercel.app/noise.svg')] opacity-5 mix-blend-overlay" />
 
                 <div className="container mx-auto px-6 relative z-10">
@@ -401,7 +401,7 @@ const AppDevelopment = () => {
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: false }}
                             transition={{ delay: 0.1 }}
-                            className="text-xl text-slate-400 max-w-2xl mx-auto"
+                            className="text-xl text-blue-100 max-w-2xl mx-auto"
                         >
                             Our expertise spans the entire technology stack, ensuring robust and scalable solutions.
                         </motion.p>
@@ -422,7 +422,7 @@ const AppDevelopment = () => {
                                 }}
                                 className="relative group perspective-1000 transform-gpu"
                             >
-                                <div className="h-full bg-slate-900/50 backdrop-blur-sm border border-slate-800 rounded-3xl p-8 flex flex-col items-center text-center hover:bg-slate-800/50 transition-colors group-hover:border-indigo-500/50">
+                                <div className="h-full bg-white/10 backdrop-blur-sm border border-white/10 rounded-3xl p-8 flex flex-col items-center text-center hover:bg-white/20 transition-colors group-hover:border-white/30">
                                     {/* Icon Container with continuous float */}
                                     <motion.div
                                         animate={{
@@ -435,13 +435,13 @@ const AppDevelopment = () => {
                                             ease: "easeInOut",
                                             delay: idx * 0.5 // stagger floats
                                         }}
-                                        className={`w-20 h-20 rounded-2xl bg-slate-800 flex items-center justify-center mb-8 border border-white/5 shadow-2xl group-hover:shadow-indigo-500/20 group-hover:scale-110 transition-all duration-300`}
+                                        className={`w-20 h-20 rounded-2xl bg-white/10 flex items-center justify-center mb-8 border border-white/5 shadow-2xl group-hover:shadow-white/20 group-hover:scale-110 transition-all duration-300`}
                                     >
                                         <cap.icon className={`w-10 h-10 ${cap.color}`} />
                                     </motion.div>
 
                                     <h3 className="text-2xl font-bold text-white mb-4">{cap.title}</h3>
-                                    <p className="text-slate-400 leading-relaxed font-light">{cap.desc}</p>
+                                    <p className="text-blue-100 leading-relaxed font-light">{cap.desc}</p>
 
                                     {/* Decoration */}
                                     <div className="absolute inset-0 rounded-3xl bg-gradient-to-b from-white/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none" />
@@ -453,7 +453,7 @@ const AppDevelopment = () => {
             </section>
 
             {/* ---------------- TECHNOLOGIES ---------------- */}
-            <section className="py-32 bg-slate-950 text-white overflow-hidden">
+            <section className="py-32 bg-[#195bac] text-white overflow-hidden">
                 <div className="container mx-auto px-6">
                     <h2 className="text-4xl md:text-6xl font-bold text-center mb-24">Technologies We Use</h2>
 
@@ -476,7 +476,7 @@ const AppDevelopment = () => {
                                                     className="w-full h-full object-contain"
                                                 />
                                             </div>
-                                            <span className="font-semibold text-slate-300">{tech.name}</span>
+                                            <span className="font-semibold text-blue-100">{tech.name}</span>
                                         </div>
                                     ))}
                                 </div>
@@ -487,8 +487,8 @@ const AppDevelopment = () => {
             </section>
 
             {/* ---------------- CTA SECTION ---------------- */}
-            <section className="py-32 relative overflow-hidden">
-                <div className="absolute inset-0 bg-gradient-to-r from-indigo-900 via-purple-900 to-indigo-900 animate-gradient-xy" />
+            <section className="py-32 relative overflow-hidden bg-[#e9f4ff]">
+                <div className="absolute inset-0 bg-white/50" />
                 <div className="absolute inset-0 bg-[url('https://grainy-gradients.vercel.app/noise.svg')] opacity-20 mix-blend-overlay" />
 
                 <div className="container mx-auto px-6 relative z-10 text-center">
@@ -497,16 +497,16 @@ const AppDevelopment = () => {
                         whileInView={{ opacity: 1, scale: 1 }}
                         viewport={{ once: false }}
                     >
-                        <h2 className="text-5xl md:text-7xl font-bold text-white mb-8 tracking-tight">
-                            Ready to build something <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-indigo-300">amazing?</span>
+                        <h2 className="text-5xl md:text-7xl font-bold text-slate-900 mb-8 tracking-tight">
+                            Ready to build something <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#195bac] to-blue-600">amazing?</span>
                         </h2>
-                        <p className="text-xl text-indigo-200 mb-12 max-w-2xl mx-auto">
+                        <p className="text-xl text-slate-600 mb-12 max-w-2xl mx-auto">
                             Let's turn your vision into a reality with our expert development team.
                         </p>
                         <Button
                             to="/contact"
                             variant="primary"
-                            className="bg-white text-indigo-900 hover:bg-indigo-50 px-12 py-5 text-xl font-bold shadow-2xl hover:scale-105 transition-transform"
+                            className="bg-[#195bac] text-white hover:bg-[#144a8f] px-12 py-5 text-xl font-bold shadow-2xl hover:scale-105 transition-transform"
                         >
                             Start Your Project
                         </Button>

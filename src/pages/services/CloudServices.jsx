@@ -145,7 +145,7 @@ const CloudServices = () => {
     }
 
     return (
-        <div className="bg-slate-50 text-slate-900 overflow-hidden font-sans selection:bg-cyan-200">
+        <div className="bg-[#e9f4ff] text-slate-900 overflow-hidden font-sans selection:bg-cyan-200">
 
             {/* ================= HERO SECTION ================= */}
             <section ref={targetRef} className="relative min-h-[90vh] flex items-center pt-20 overflow-hidden bg-gradient-to-br from-blue-600 via-cyan-500 to-sky-400">
@@ -268,7 +268,7 @@ const CloudServices = () => {
             </section>
 
             {/* ================= SERVICES SECTION ================= */}
-            <section className="py-24 relative overflow-hidden bg-slate-50">
+            <section className="py-24 relative overflow-hidden bg-[#e9f4ff]">
                 <div className="container mx-auto px-6 relative z-10">
                     <motion.div
                         initial={{ opacity: 0, y: 20 }}
@@ -373,7 +373,7 @@ const CloudServices = () => {
             </section>
 
             {/* ================= PROCESS SECTION (TIMELINE) ================= */}
-            <section className="py-32 bg-slate-50 relative overflow-hidden">
+            <section className="py-32 bg-[#e9f4ff] relative overflow-hidden">
                 <div className="container mx-auto px-6 relative z-10">
                     <motion.div
                         initial={{ opacity: 0, y: 20 }}
@@ -501,8 +501,8 @@ const CloudServices = () => {
             </section>
 
             {/* ================= CTA SECTION ================= */}
-            <section className="py-32 relative text-center overflow-hidden bg-slate-900 text-white">
-                <div className="absolute inset-0 bg-gradient-to-br from-blue-900 via-slate-900 to-cyan-900 opacity-50" />
+            <section className="py-32 relative text-center overflow-hidden bg-[#195bac] text-white">
+                <div className="absolute inset-0 bg-gradient-to-br from-[#195bac] via-[#144a8f] to-[#0f3465] opacity-50" />
                 <div className="absolute inset-0 bg-[url('https://grainy-gradients.vercel.app/noise.svg')] opacity-10 mix-blend-overlay" />
 
                 <div className="container mx-auto px-6 relative z-10">
@@ -517,7 +517,7 @@ const CloudServices = () => {
 
                         <Button
                             to="/contact"
-                            className="bg-blue-600 text-white hover:bg-blue-500 px-12 py-5 text-xl font-bold rounded-full shadow-[0_0_40px_-10px_rgba(59,130,246,0.6)] hover:scale-105 transition-transform"
+                            className="bg-white text-[#195bac] hover:bg-blue-50 px-12 py-5 text-xl font-bold rounded-full shadow-[0_0_40px_-10px_rgba(255,255,255,0.6)] hover:scale-105 transition-transform"
                         >
                             Start Your Project
                         </Button>

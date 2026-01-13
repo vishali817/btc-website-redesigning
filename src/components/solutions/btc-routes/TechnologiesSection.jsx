@@ -38,9 +38,9 @@ const techIcons = [
 
 const TechnologiesSection = () => {
     return (
-        <section className="py-24 bg-slate-950 relative overflow-hidden" id="technologies">
+        <section className="py-24 bg-[#195bac] relative overflow-hidden" id="technologies">
             {/* Background Gradient */}
-            <div className="absolute inset-0 bg-gradient-to-b from-slate-900 to-slate-950" />
+            <div className="absolute inset-0 bg-gradient-to-b from-[#195bac] to-[#0f3465]" />
             <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/carbon-fibre.png')] opacity-10" />
 
             <div className="container mx-auto px-6 relative z-10">
@@ -53,7 +53,7 @@ const TechnologiesSection = () => {
                     >
                         Technologies You Will Master
                     </motion.h2>
-                    <p className="text-slate-400">Master the most in-demand tools and frameworks.</p>
+                    <p className="text-blue-100">Master the most in-demand tools and frameworks.</p>
                 </div>
 
                 <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-8 gap-8">
@@ -71,10 +71,10 @@ const TechnologiesSection = () => {
                                 <motion.div
                                     animate={{ rotate: 360 }}
                                     transition={{ duration: 10, repeat: Infinity, ease: "linear" }}
-                                    className="absolute inset-0 rounded-full border border-dashed border-slate-700/50 group-hover:border-white/20"
+                                    className="absolute inset-0 rounded-full border border-dashed border-white/20 group-hover:border-white/40"
                                 />
                                 <div
-                                    className="absolute inset-0 bg-gradient-to-br from-slate-800 to-slate-900 rounded-full opacity-50 backdrop-blur-sm shadow-[0_0_15px_rgba(0,0,0,0.5)] border border-slate-700 group-hover:shadow-[0_0_25px_rgba(255,255,255,0.1)] transition-all duration-500"
+                                    className="absolute inset-0 bg-gradient-to-br from-white/10 to-white/5 rounded-full opacity-50 backdrop-blur-sm shadow-[0_0_15px_rgba(0,0,0,0.5)] border border-white/10 group-hover:shadow-[0_0_25px_rgba(255,255,255,0.1)] transition-all duration-500"
                                 />
 
                                 {/* Icon with 3D rotation on hover */}
@@ -87,7 +87,7 @@ const TechnologiesSection = () => {
                                 </motion.div>
                             </div>
 
-                            <span className="text-slate-400 font-medium group-hover:text-white transition-colors duration-300">
+                            <span className="text-blue-100 font-medium group-hover:text-white transition-colors duration-300">
                                 {tech.name}
                             </span>
                         </motion.div>
