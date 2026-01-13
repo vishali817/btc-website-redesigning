@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { Menu, X, Code2, ChevronDown } from 'lucide-react';
-import btcLogo from '../assets/burj_tech_consultancy_logo.jpg';
+import btcLogo from '../assets/burj_tech_consultancy_logo.png';
 import Button from './Button';
 
 const Navbar = () => {
@@ -55,12 +55,12 @@ const Navbar = () => {
     const isServiceActive = location.pathname.startsWith('/services') || location.pathname.startsWith('/solutions');
 
     return (
-        <nav className="fixed w-full z-50 transition-all duration-300 bg-white shadow-md py-4">
+        <nav className={`fixed w-full z-50 transition-all duration-300 bg-white ${scrolled ? 'shadow-lg py-2' : 'shadow-none py-4'}`}>
             <div className="container mx-auto px-4 flex items-center justify-between">
                 {/* Logo */}
                 {/* Logo */}
                 <Link to="/" className="flex items-center relative z-50 py-2 ml-8">
-                    <img src={btcLogo} alt="Burj Tech Consultancy" className="h-32 w-auto object-contain transition-transform duration-300 hover:scale-105" />
+                    <img src={btcLogo} alt="Burj Tech Consultancy" className={`w-auto object-contain transition-all duration-300 ${scrolled ? 'h-20' : 'h-32'}`} />
                 </Link>
 
                 {/* Desktop Menu */}
@@ -107,9 +107,9 @@ const Navbar = () => {
                             </Link>
                         );
                     })}
-                    <a href="https://www.burjtechconsultancy.com/consultation" className="py-2 px-5 hidden lg:inline-flex bg-secondary hover:bg-secondary/90 text-white font-medium rounded-lg transition-colors">
+                    <Link to="/consultation" className="py-2 px-5 hidden lg:inline-flex bg-secondary hover:bg-secondary/90 text-white font-medium rounded-lg transition-colors">
                         Get Consultation
-                    </a>
+                    </Link>
                 </div>
 
                 {/* Mobile Toggle */}
@@ -170,9 +170,9 @@ const Navbar = () => {
                             );
                         })}
                         <div className="pt-6">
-                            <a href="https://www.burjtechconsultancy.com/consultation" className="w-full flex justify-center py-3 bg-secondary hover:bg-secondary/90 text-white font-medium rounded-lg transition-colors">
+                            <Link to="/consultation" className="w-full flex justify-center py-3 bg-secondary hover:bg-secondary/90 text-white font-medium rounded-lg transition-colors">
                                 Get Consultation
-                            </a>
+                            </Link>
                         </div>
                     </div>
                 </div>

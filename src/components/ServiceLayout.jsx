@@ -14,7 +14,7 @@ const ServiceLayout = ({
     useCases = [],
 }) => {
     return (
-        <div className="pt-24 pb-20">
+        <div className="pb-20">
             {/* Hero Section */}
             <section className="container mx-auto px-6 mb-20">
                 <div className="flex flex-col md:flex-row items-center gap-12">

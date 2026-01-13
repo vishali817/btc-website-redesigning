@@ -1,5 +1,5 @@
 import React from 'react';
-import Layout from '../components/Layout';
+
 import { motion } from 'framer-motion';
 import { Code, Smartphone, Gamepad2, Cloud, Shield, Brain, Database, Globe } from 'lucide-react';
 import ServiceCard from '../components/ServiceCard';
@@ -54,7 +54,7 @@ const Services = () => {
     ];
 
     return (
-        <Layout>
+        <>
             <section className="bg-slate-900 text-white py-20">
                 <div className="container mx-auto px-6 text-center">
                     <motion.h1
@@ -88,7 +88,7 @@ const Services = () => {
                     </p>
                 </div>
             </section>
-        </Layout>
+        </>
     );
 };
 

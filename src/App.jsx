@@ -1,5 +1,6 @@
 import React from 'react';
 import { Routes, Route } from 'react-router-dom';
+import Layout from './components/Layout';
 
 import Home from './pages/Home';
 import About from './pages/About';
@@ -57,29 +58,31 @@ function App() {
   }, [location]);
 
   return (
-    <Routes>
-      <Route path="/" element={<Home />} />
-      <Route path="/about" element={<About />} />
-      <Route path="/products" element={<Products />} />
-      <Route path="/services" element={<Services />} />
-      <Route path="/careers" element={<Careers />} />
-      <Route path="/contact" element={<Contact />} />
-      <Route path="/consultation" element={<Consultation />} />
-      <Route path="/terms-and-conditions" element={<TermsAndConditions />} />
+    <Layout>
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/about" element={<About />} />
+        <Route path="/products" element={<Products />} />
+        <Route path="/services" element={<Services />} />
+        <Route path="/careers" element={<Careers />} />
+        <Route path="/contact" element={<Contact />} />
+        <Route path="/consultation" element={<Consultation />} />
+        <Route path="/terms-and-conditions" element={<TermsAndConditions />} />
 
-      {/* Solutions Pages */}
-      <Route path="/solutions/btc-linx" element={<BTCLinx />} />
-      <Route path="/solutions/btc-routes" element={<BTCRoutes />} />
-      <Route path="/solutions/btc-zonet" element={<BTCZonet />} />
+        {/* Solutions Pages */}
+        <Route path="/solutions/btc-linx" element={<BTCLinx />} />
+        <Route path="/solutions/btc-routes" element={<BTCRoutes />} />
+        <Route path="/solutions/btc-zonet" element={<BTCZonet />} />
 
-      {/* Service detail pages */}
-      <Route path="/services/web-development" element={<WebDevelopment />} />
-      <Route path="/services/app-development" element={<AppDevelopment />} />
-      <Route path="/services/ui-ux-design" element={<UIUXDesign />} />
-      <Route path="/services/game-development" element={<GameDevelopment />} />
-      <Route path="/services/ai-ml-development" element={<AIMLDevelopment />} />
-      <Route path="/services/cloud-services" element={<CloudServices />} />
-    </Routes>
+        {/* Service detail pages */}
+        <Route path="/services/web-development" element={<WebDevelopment />} />
+        <Route path="/services/app-development" element={<AppDevelopment />} />
+        <Route path="/services/ui-ux-design" element={<UIUXDesign />} />
+        <Route path="/services/game-development" element={<GameDevelopment />} />
+        <Route path="/services/ai-ml-development" element={<AIMLDevelopment />} />
+        <Route path="/services/cloud-services" element={<CloudServices />} />
+      </Routes>
+    </Layout>
   );
 }
 

@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence, LayoutGroup } from 'framer-motion';
-import Layout from '../components/Layout';
+
 import { Shield, Book, Mail, Cpu, Truck, Calendar, MessageSquare, Database, Share2, Clock, Globe, ArrowRight, CheckCircle2, Layers } from 'lucide-react';
 
 const Products = () => {
@@ -139,7 +139,7 @@ const Products = () => {
     ];
 
     return (
-        <Layout>
+        <>
             <div className="relative min-h-screen bg-slate-900 overflow-hidden font-sans selection:bg-secondary/30 selection:text-white pt-32 pb-32">
 
                 {/* Background Ambient Effects */}
@@ -228,7 +228,7 @@ const Products = () => {
                     </div>
                 </div>
             </div>
-        </Layout>
+        </>
     );
 };
 

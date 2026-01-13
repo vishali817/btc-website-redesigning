@@ -1,11 +1,11 @@
 import React from 'react';
-import Layout from '../components/Layout';
+
 import Button from '../components/Button';
 import { Briefcase } from 'lucide-react';
 
 const Careers = () => {
     return (
-        <Layout>
+        <>
             <section className="py-20 bg-slate-50">
                 <div className="container mx-auto px-6 text-center">
                     <h1 className="text-4xl md:text-5xl font-bold text-slate-900 mb-6">Join Our Team</h1>
@@ -62,7 +62,7 @@ const Careers = () => {
                     </div>
                 </div>
             </section>
-        </Layout>
+        </>
     );
 };
 

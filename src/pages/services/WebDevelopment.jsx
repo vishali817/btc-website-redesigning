@@ -19,7 +19,7 @@ import {
   LayoutTemplate,
   Rocket
 } from "lucide-react";
-import Layout from "../../components/Layout";
+
 import Button from "../../components/Button";
 
 /* ---------------- ANIMATION VARIANTS ---------------- */
@@ -178,9 +178,9 @@ const WebDevelopment = () => {
   const heroOpacity = useTransform(scrollYProgress, [0, 0.5], [1, 0]);
 
   return (
-    <Layout>
+    <>
       {/* ================= HERO SECTION (Updated Text) ================= */}
-      <section ref={targetRef} className="relative pt-44 pb-36 overflow-hidden bg-slate-50">
+      <section ref={targetRef} className="relative pb-36 overflow-hidden bg-slate-50">
 
         {/* Advanced Gradient Background */}
         <div className="absolute inset-0 bg-gradient-to-br from-slate-50 via-white to-blue-50/50" />
@@ -319,55 +319,108 @@ const WebDevelopment = () => {
         </div>
       </section>
 
-      {/* ================= PROCESS SECTION (ADVANCED 3D GRID) ================= */}
-      <section className="py-32 bg-slate-900 text-white overflow-hidden relative">
+      {/* ================= PROCESS SECTION (TIMELINE) ================= */}
+      <section className="py-32 bg-slate-900 text-white relative overflow-hidden">
         <div className="absolute inset-0 bg-[url('https://grainy-gradients.vercel.app/noise.svg')] opacity-20 mix-blend-overlay" />
-        <div className="absolute top-0 inset-x-0 h-px bg-gradient-to-r from-transparent via-white/10 to-transparent" />
 
         <div className="container mx-auto px-6 relative z-10">
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: false }}
-            className="text-center mb-20"
-          >
-            <h2 className="text-4xl md:text-5xl font-bold mb-6 tracking-tight">Our Web Development Process</h2>
-            <p className="text-slate-400 max-w-2xl mx-auto text-lg">A structured approach to delivering excellence at every stage.</p>
-          </motion.div>
+          <div className="text-center mb-20">
+            <h2 className="text-4xl md:text-5xl font-bold mb-6">Our Web Development Process</h2>
+            <p className="text-xl text-slate-400">A structured approach to delivering excellence at every stage.</p>
+          </div>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {processSteps.map((step, i) => (
-              <motion.div
-                key={i}
-                initial={{ opacity: 0, y: 40 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: false }}
-                transition={{ delay: i * 0.1 }}
-                whileHover={{ y: -10, scale: 1.02 }}
-                className="bg-white/5 backdrop-blur-md p-8 rounded-3xl border border-white/10 hover:border-white/20 transition-all duration-500 relative group overflow-hidden"
-              >
-                {/* Number Watermark */}
-                <div className="absolute -top-4 -right-4 text-[8rem] font-bold text-white/[0.02] group-hover:text-white/[0.04] transition-colors leading-none select-none">
-                  {step.id}
-                </div>
+          <div className="relative max-w-5xl mx-auto">
+            {/* Center Line */}
+            <div className="absolute left-[28px] md:left-1/2 top-0 bottom-0 w-1 bg-gradient-to-b from-blue-500 via-purple-500 to-emerald-500 hidden md:block opacity-30" />
+            <div className="absolute left-[28px] top-0 bottom-0 w-0.5 bg-gradient-to-b from-blue-500 via-purple-500 to-emerald-500 md:hidden opacity-30" />
 
-                <div className="relative z-10">
-                  <motion.div
-                    variants={floatComplex}
-                    animate="animate"
-                    className={`w-14 h-14 ${step.color} rounded-2xl flex items-center justify-center mb-6 shadow-lg shadow-black/20`}
-                  >
-                    <step.icon className="w-7 h-7 text-white" />
-                  </motion.div>
+            <div className="space-y-12 md:space-y-24">
+              {processSteps.map((step, idx) => {
+                const isEven = idx % 2 === 0;
+                return (
+                  <div key={idx} className={`relative flex items-center md:justify-between ${isEven ? 'md:flex-row' : 'md:flex-row-reverse'}`}>
 
-                  <h3 className="text-2xl font-bold mb-3 group-hover:text-blue-300 transition-colors">{step.title}</h3>
-                  <p className="text-slate-400 text-sm leading-relaxed">{step.desc}</p>
-                </div>
+                    {/* Center Node / Icon Marker */}
+                    <div className="absolute left-[28px] md:left-1/2 -translate-x-1/2 z-10">
+                      <motion.div
+                        animate={{
+                          boxShadow: ["0 0 0 0px rgba(59, 130, 246, 0.4)", "0 0 0 20px rgba(59, 130, 246, 0)"],
+                        }}
+                        transition={{ duration: 2, repeat: Infinity }}
+                        className="w-14 h-14 rounded-full bg-slate-900 border-4 border-blue-500 flex items-center justify-center relative shadow-[0_0_20px_rgba(59,130,246,0.5)]"
+                      >
+                        <step.icon className="w-6 h-6 text-white" />
+                      </motion.div>
+                    </div>
 
-                {/* Cyberpunk Glow Line */}
-                <div className="absolute bottom-0 left-0 w-full h-1 bg-gradient-to-r from-blue-500 via-purple-500 to-pink-500 transform scale-x-0 group-hover:scale-x-100 transition-transform duration-700 origin-left" />
-              </motion.div>
-            ))}
+                    {/* Content Side with 3D Hover Context */}
+                    <motion.div
+                      initial={{ opacity: 0, x: isEven ? -50 : 50, y: 20 }}
+                      whileInView={{ opacity: 1, x: 0, y: 0 }}
+                      viewport={{ once: false, margin: "-100px" }}
+                      transition={{ duration: 0.6, ease: "easeOut" }}
+                      className={`ml-20 md:ml-0 md:w-[45%] ${isEven ? 'md:text-right' : 'md:text-left'} perspective-1000`}
+                    >
+                      <motion.div
+                        animate={{
+                          y: [0, -5, 0],
+                        }}
+                        transition={{
+                          duration: 4,
+                          repeat: Infinity,
+                          ease: "easeInOut",
+                          delay: idx * 0.5
+                        }}
+                        whileHover={{
+                          y: -10,
+                          scale: 1.02,
+                          rotateX: 5,
+                          rotateY: isEven ? -5 : 5,
+                          boxShadow: "0 25px 50px -12px rgba(59, 130, 246, 0.4)",
+                          borderColor: "rgba(59, 130, 246, 0.8)"
+                        }}
+                        className="group p-8 rounded-3xl bg-white/5 border border-white/10 transition-all duration-300 backdrop-blur-sm relative overflow-hidden transform-gpu preserve-3d"
+                      >
+                        {/* 1. Background Gradient Shift */}
+                        <div className="absolute inset-0 bg-gradient-to-br from-blue-500/0 via-purple-500/0 to-emerald-500/0 group-hover:from-blue-900/40 group-hover:via-purple-900/20 group-hover:to-emerald-900/20 opacity-0 group-hover:opacity-100 transition-all duration-500 pointer-events-none" />
+
+                        {/* 2. Light Sweep Effect */}
+                        <div className="absolute inset-0 bg-gradient-to-tr from-transparent via-white/10 to-transparent translate-x-[-150%] group-hover:animate-shimmer pointer-events-none" />
+
+                        {/* 3. Icon Interaction & Number */}
+                        <div className="relative z-10">
+                          <span className={`text-sm font-bold opacity-50 mb-4 block tracking-widest uppercase group-hover:text-blue-300 group-hover:opacity-100 transition-all duration-300 transform group-hover:translate-x-1 ${isEven ? 'md:ml-auto' : 'md:mr-auto'}`}>
+                            Step 0{idx + 1}
+                          </span>
+
+                          <div className={`flex items-center gap-4 mb-4 ${isEven ? 'md:flex-row-reverse' : 'md:flex-row'}`}>
+                            <div className="relative">
+                              <div className="absolute inset-0 bg-blue-500 blur-xl opacity-0 group-hover:opacity-40 transition-opacity duration-300 rounded-full" />
+                              <step.icon className="w-8 h-8 text-blue-400 group-hover:text-white relative z-10 transform transition-all duration-500 group-hover:rotate-[360deg] group-hover:scale-110" />
+                            </div>
+
+                            <div className="relative">
+                              <h3 className="text-2xl font-bold text-white group-hover:text-blue-100 transition-colors">
+                                {step.title}
+                              </h3>
+                              {/* Title Underline Animation */}
+                              <span className={`absolute -bottom-1 h-0.5 bg-blue-500 transition-all duration-500 w-0 group-hover:w-full ${isEven ? 'right-0' : 'left-0'}`} />
+                            </div>
+                          </div>
+
+                          <p className="text-slate-400 group-hover:text-slate-200 transition-all duration-300 leading-relaxed transform group-hover:translate-x-1">
+                            {step.desc}
+                          </p>
+                        </div>
+                      </motion.div>
+                    </motion.div>
+
+                    {/* Empty Spacer Side */}
+                    <div className="hidden md:block md:w-[45%]" />
+                  </div>
+                );
+              })}
+            </div>
           </div>
         </div>
       </section>
@@ -510,7 +563,7 @@ const WebDevelopment = () => {
           </motion.div>
         </div>
       </section>
-    </Layout>
+    </>
   );
 };
 

@@ -1,14 +1,13 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { Code, Smartphone, Gamepad2, ChevronRight, Network, Waypoints, Layers, Cpu } from 'lucide-react';
-import Layout from '../components/Layout';
 import Button from '../components/Button';
 import ServiceCard from '../components/ServiceCard';
 import SolutionCardComponent from '../components/solutions/SolutionCard';
 
 import btcLinxLogo from '../assets/images/btc-linx-logo.png';
-import btcRoutesLogo from '../assets/images/btc-routes-logo.jpg';
-import btcZonetLogo from '../assets/images/btc-zonet-logo.jpeg';
+import btcRoutesLogo from '../assets/images/btc-routes-logo.png';
+import btcZonetLogo from '../assets/images/btc-zonet-logo.png';
 
 // New Strict Components
 import WhoWeAre from '../components/home/WhoWeAre';
@@ -57,7 +56,7 @@ const Home = () => {
     ];
 
     return (
-        <Layout>
+        <>
             {/* 1. Hero Section */}
             <section className="relative overflow-hidden bg-slate-50 pt-44 pb-32 lg:pt-52 lg:pb-40">
                 <div className="absolute top-0 right-0 -mr-20 -mt-20 w-96 h-96 bg-secondary/10 rounded-full blur-3xl opacity-50 animate-pulse"></div>
@@ -355,7 +354,7 @@ const Home = () => {
 
             {/* 9. Contact Section */}
             <ContactSection />
-        </Layout>
+        </>
     );
 };
 

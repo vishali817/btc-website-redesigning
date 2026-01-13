@@ -5,7 +5,7 @@ import { Link } from 'react-router-dom';
 
 const BTCZonet = () => {
     return (
-        <div className="min-h-screen bg-black text-white pt-20">
+        <div className="min-h-screen bg-black text-white">
             {/* Hero Section */}
             <section className="relative min-h-[90vh] flex flex-col justify-center items-center text-center overflow-hidden">
                 <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-indigo-900/40 via-black to-black" />

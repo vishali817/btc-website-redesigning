@@ -4,7 +4,7 @@ import Button from '../components/Button';
 
 const TermsAndConditions = () => {
     return (
-        <div className="pt-28 pb-20 min-h-screen bg-slate-50">
+        <div className="pb-20 min-h-screen bg-slate-50">
             <div className="container mx-auto px-6 max-w-4xl">
                 <motion.div
                     initial={{ opacity: 0, y: 20 }}

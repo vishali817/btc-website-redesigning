@@ -10,6 +10,10 @@ const Layout = ({ children }) => {
         window.scrollTo(0, 0);
     }, [pathname]);
 
+    if (pathname === '/solutions/btc-linx' || pathname === '/solutions/btc-routes') {
+        return <>{children}</>;
+    }
+
     return (
         <div className="flex flex-col min-h-screen">
             <Navbar />

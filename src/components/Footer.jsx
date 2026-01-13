@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import { Twitter, Linkedin, Instagram, Mail, Phone, MapPin, Code2, MessageCircle } from 'lucide-react';
-import btcLogo from '../assets/burj_tech_consultancy_logo.jpg';
+import btcLogo from '../assets/burj_tech_consultancy_logo.png';
 
 const Footer = () => {
     return (

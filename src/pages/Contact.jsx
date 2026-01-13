@@ -1,5 +1,5 @@
 import React from 'react';
-import Layout from '../components/Layout';
+
 import Button from '../components/Button';
 import { Mail, Phone, MapPin, Send } from 'lucide-react';
 import { motion } from 'framer-motion';
@@ -29,7 +29,7 @@ const Contact = () => {
     };
 
     return (
-        <Layout>
+        <>
             <section className="relative py-24 bg-slate-50 overflow-hidden min-h-screen">
                 {/* Background Elements */}
                 <div className="absolute top-0 left-0 w-full h-full overflow-hidden pointer-events-none">
@@ -195,7 +195,7 @@ const Contact = () => {
                     </div>
                 </div>
             </section>
-        </Layout >
+        </>
     );
 };
 
