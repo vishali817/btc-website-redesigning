@@ -111,26 +111,12 @@ const Home = () => {
                             transition={{ duration: 1 }}
                             className="relative h-[400px] lg:h-[600px] w-full flex items-center justify-center lg:justify-end"
                         >
-                            <div className="relative w-full h-[420px] lg:h-[600px] rounded-3xl overflow-hidden">
+                            <div className="relative w-full h-[500px] lg:h-[650px] rounded-3xl overflow-hidden border border-[#195bac]/20 bg-[#e9f4ff] z-10 shadow-2xl">
                                 <Spline
                                     scene="https://prod.spline.design/TyfIPkk14Ds7sL0t/scene.splinecode"
                                     className="w-full h-full"
                                 />
-                                {/* Overlay to prevent interactions if needed, or just partial */}
-                                <div className="absolute inset-0 pointer-events-none mix-blend-overlay bg-gradient-to-tr from-secondary/10 to-transparent" />
                             </div>
-
-                            {/* Decorative Floating Elements */}
-                            <motion.div
-                                animate={{ y: [0, -20, 0] }}
-                                transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
-                                className="absolute -top-10 -right-10 w-24 h-24 bg-gradient-to-br from-secondary to-accent rounded-full blur-2xl opacity-40 animate-pulse pointer-events-none"
-                            />
-                            <motion.div
-                                animate={{ y: [0, 20, 0] }}
-                                transition={{ duration: 5, repeat: Infinity, ease: "easeInOut", delay: 1 }}
-                                className="absolute -bottom-10 -left-10 w-32 h-32 bg-gradient-to-tr from-accent to-secondary rounded-full blur-3xl opacity-30 animate-pulse pointer-events-none"
-                            />
                         </motion.div>
                     </div>
                 </div>
