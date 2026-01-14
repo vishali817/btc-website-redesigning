@@ -225,41 +225,43 @@ const CloudServices = () => {
                         {/* Main Cloud Cluster */}
                         <motion.div
                             style={{ y: cloud1Y }}
-                            className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px]"
+                            className="absolute inset-0 flex items-center justify-center pointer-events-none"
                         >
-                            {/* Central Server/Core */}
-                            <motion.div
-                                animate={{ y: [0, -20, 0] }}
-                                transition={{ duration: 6, repeat: Infinity, ease: "easeInOut" }}
-                                className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 z-10"
-                            >
-                                <div className="w-40 h-40 bg-white/10 backdrop-blur-xl border border-white/40 rounded-3xl shadow-[0_0_60px_rgba(255,255,255,0.3)] flex items-center justify-center transform rotate-12">
-                                    <Server className="w-20 h-20 text-white" />
-                                </div>
-                            </motion.div>
+                            {/* Abstract Center Decor - Soft Glowing Blobs & Tech Rings */}
 
-                            {/* Orbiting Elements */}
-                            {[Cloud, Database, Lock, Globe].map((Icon, idx) => (
+                            {/* 1. Large Soft Glow (Pulse) */}
+                            <motion.div
+                                animate={{ scale: [1, 1.2, 1], opacity: [0.3, 0.5, 0.3] }}
+                                transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
+                                className="absolute w-[400px] h-[400px] bg-blue-500/20 rounded-full blur-[80px]"
+                            />
+
+                            {/* 2. Inner Core Glow */}
+                            <motion.div
+                                animate={{ scale: [1, 1.1, 1], opacity: [0.5, 0.8, 0.5] }}
+                                transition={{ duration: 2, repeat: Infinity, ease: "easeInOut" }}
+                                className="absolute w-[200px] h-[200px] bg-cyan-400/30 rounded-full blur-[40px]"
+                            />
+
+                            {/* 3. Tech Rings (Rotating) */}
+                            {[...Array(3)].map((_, idx) => (
                                 <motion.div
-                                    key={idx}
-                                    className="absolute w-20 h-20 bg-white shadow-xl rounded-2xl flex items-center justify-center text-blue-500"
+                                    key={`ring-${idx}`}
+                                    className="absolute rounded-full border border-white/10"
                                     style={{
-                                        top: '50%',
-                                        left: '50%',
-                                        marginLeft: '-2.5rem',
-                                        marginTop: '-2.5rem',
+                                        width: 250 + idx * 80, // 250, 330, 410
+                                        height: 250 + idx * 80,
                                     }}
-                                    animate={{
-                                        x: Math.cos(idx * Math.PI / 2) * 180,
-                                        y: Math.sin(idx * Math.PI / 2) * 180,
-                                        rotate: [0, 10, -10, 0]
-                                    }}
+                                    animate={{ rotate: [0, 360] }}
                                     transition={{
-                                        x: { duration: 20, repeat: Infinity, ease: "linear", repeatType: "mirror" }, // Simple orbit sim
-                                        y: { duration: 25, repeat: Infinity, ease: "linear", repeatType: "mirror" }
+                                        duration: 20 + idx * 5,
+                                        repeat: Infinity,
+                                        ease: "linear",
+                                        reverse: idx % 2 !== 0
                                     }}
                                 >
-                                    <Icon className="w-10 h-10" />
+                                    {/* Decorative Node on Ring */}
+                                    <div className="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 w-2 h-2 bg-white/60 rounded-full shadow-[0_0_10px_rgba(255,255,255,0.8)]" />
                                 </motion.div>
                             ))}
                         </motion.div>

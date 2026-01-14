@@ -556,7 +556,7 @@ const UIUXDesign = () => {
 
                         {/* 4. BOTTOM CENTER - Simplicity */}
                         <motion.div
-                            className="absolute bottom-[5%] left-1/2 -translate-x-1/2 w-[340px] perspective-1000"
+                            className="absolute bottom-[-30px] left-1/2 -translate-x-1/2 w-[340px] perspective-1000"
                             initial={{ y: 50, opacity: 0 }}
                             whileInView={{ y: 0, opacity: 1 }}
                             transition={{ duration: 0.8, delay: 0.6 }}

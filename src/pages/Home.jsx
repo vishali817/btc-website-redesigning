@@ -103,6 +103,8 @@ const Home = () => {
                             </motion.div>
                         </div>
 
+
+
                         {/* Right Side Visual - Spline 3D Integration */}
                         <motion.div
                             initial={{ opacity: 0, x: 50 }}
@@ -112,10 +114,11 @@ const Home = () => {
                             className="relative h-[400px] lg:h-[600px] w-full flex items-center justify-center lg:justify-end"
                         >
                             <div className="relative w-full h-[500px] lg:h-[650px] rounded-3xl overflow-hidden border border-[#195bac]/20 bg-[#e9f4ff] z-10 shadow-2xl">
-                                <Spline
-                                    scene="https://prod.spline.design/TyfIPkk14Ds7sL0t/scene.splinecode"
-                                    className="w-full h-full"
-                                />
+                                <div className="w-full h-[500px] lg:h-[650px]">
+                                    <Spline
+                                        scene="https://prod.spline.design/TyfIPkk14Ds7sL0t/scene.splinecode"
+                                    />
+                                </div>
                             </div>
                         </motion.div>
                     </div>
